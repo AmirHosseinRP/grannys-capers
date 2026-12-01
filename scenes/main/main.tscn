@@ -5,6 +5,7 @@
 [ext_resource type="AudioStream" uid="uid://c0rohuud0ny0h" path="res://assets/audio/music/Boogie Party.mp3" id="2_qtv3y"]
 [ext_resource type="PackedScene" uid="uid://bjyma426mefft" path="res://scenes/typography/typography.tscn" id="3_6q06x"]
 [ext_resource type="Texture2D" uid="uid://cxjykk8513y8" path="res://assets/images/GrannyPose-removebg-preview.png" id="4_i3fi7"]
+[ext_resource type="PackedScene" uid="uid://jj87ywaob8wm" path="res://scenes/floating_start/floating_stars.tscn" id="6_ow5a4"]
 
 [sub_resource type="LabelSettings" id="LabelSettings_6q06x"]
 font_size = 48
@@ -82,6 +83,20 @@ tracks/1/keys = {
 "transitions": PackedFloat32Array(1),
 "update": 0,
 "values": [Color(1, 1, 1, 0)]
+}
+tracks/2/type = "method"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath(".")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(3),
+"transitions": PackedFloat32Array(1),
+"values": [{
+"args": [true],
+"method": &"set_is_menu_loaded"
+}]
 }
 
 [sub_resource type="AnimationLibrary" id="AnimationLibrary_hujxm"]
@@ -187,3 +202,12 @@ libraries/ = SubResource("AnimationLibrary_hujxm")
 [node name="AnimationTree" type="AnimationTree" parent="." unique_id=2051100329]
 tree_root = SubResource("AnimationNodeStateMachine_blt1j")
 anim_player = NodePath("../AnimationPlayer")
+
+[node name="FloatingStars" parent="." unique_id=1746567143 instance=ExtResource("6_ow5a4")]
+position = Vector2(411, 760)
+
+[node name="FloatingStars2" parent="." unique_id=591156719 instance=ExtResource("6_ow5a4")]
+position = Vector2(1245, 758)
+
+[node name="FloatingStars3" parent="." unique_id=588567795 instance=ExtResource("6_ow5a4")]
+position = Vector2(1723, 762)

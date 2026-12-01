@@ -1,5 +1,5 @@
 78098b89c88a74ebe8c20117b8754620
-::res://::1796037676
+::res://::1796125133
 icon.svg::CompressedTexture2D::8116842358924895146::1749023754::1796032223::1::::<><><>0<>0<>02755907e2a66c178f27b48fcc5e9e02<>res://.godot/imported/icon.svg-218a8f2b3041327d8a5756f3a245f83b.ctex::
 ::res://addons/::1796033979
 ::res://addons/pretty-gd/::1796033979
@@ -15,11 +15,13 @@ Boogie Party.mp3::AudioStreamMP3::6563520500145438097::1756328536::1796032223::1
 Lord of the Rangs.mp3::AudioStreamMP3::5221147522824022186::1756328536::1796032223::1::::<><><>0<>0<>4391079a96495357d48e46494fcb625d<>res://.godot/imported/Lord of the Rangs.mp3-55e923b2f37d77dec46fd4755bafba9a.mp3str::
 ::res://assets/fonts/::1796032223
 LuckiestGuy-Regular.ttf::FontFile::6808066846248396204::1739380339::1796032223::1::::<><><>0<>0<>ce748746677c665e4de45330682dee0a<>res://.godot/imported/LuckiestGuy-Regular.ttf-c4c7b931b81deae8d808cda2d33d2791.fontdata::
-::res://assets/images/::1796032226
+::res://assets/images/::1796127705
 BG_2D.jpeg::CompressedTexture2D::472809143760338440::1749105782::1796032226::1::::<><><>0<>0<>c583d7c1335a238e1581727cd7ef519b<>res://.godot/imported/BG_2D.jpeg-6da204eb616fa7966a4ee7f3320364e7.ctex::
 GrannyPose-removebg-preview.png::CompressedTexture2D::188448229830115089::1740405441::1796032223::1::::<><><>0<>0<>719f926dba90a09ff31a744ac01b6584<>res://.godot/imported/GrannyPose-removebg-preview.png-15a63d60a31a30dbfc33079f072d881b.ctex::
 ::res://assets/images/hdr/::1796032227
 LevelSky.hdr::CompressedTexture2D::4853958740976235483::1749024279::1796032227::1::::<><><>0<>0<>1ea5ca1fc0103e29eeea353627656b4d<>res://.godot/imported/LevelSky.hdr-c5c7e505977b3388790a7fd757d10fb7.bptc.ctex::
+::res://assets/images/textures/::1796127709
+dot.png::CompressedTexture2D::8648517040990386959::1796127709::1796127709::1::::<><><>0<>0<>1936742c0a423b5f77dfd468e8a0a13c<>res://.godot/imported/dot.png-4ea3f94a479da892bbecb0ebc411ec74.ctex::
 ::res://assets/models/::1750855920
 ::res://classes/::1796032079
 granny-utils.gd::GDScript::6644533540729907616::1750855892::0::1::::GrannyUtils<>RefCounted<><>0<>0<><>::
@@ -29,13 +31,17 @@ signal-hub.gd::GDScript::4905435906850129744::1750856202::0::1::::<>Node<><>0<>0
 ::res://resources/::1796032135
 high-score.gd::GDScript::7607514170343131357::1749045531::0::1::::HighScore<>Resource<><>0<>0<><>::
 high-scores.gd::GDScript::85427351559090885::1749045522::0::1::::HighScores<>Resource<><>0<>0<><>::
-::res://scenes/::1796032146
+::res://scenes/::1796125924
+::res://scenes/floating_start/::1796125938
+floating_stars.tscn::PackedScene::652341093259966948::1796125938::0::1::::<><><>0<>0<><>::
 ::res://scenes/hud/::1796032154
 hud.gd::GDScript::3673489168199257680::1750849584::0::1::::<>Control<><>0<>0<><>::
 hud.tscn::PackedScene::7738289071517410559::1750849588::0::1::::<><><>0<>0<><>::uid://bslp3hmi6b0do::::res://Scenes/Hud/Hud.gd
 ::res://scenes/level/::1796035881
 level-base.gd::GDScript::7906080679076770369::1796035564::0::1::::<>Node<><>0<>0<><>::
 level-base.tscn::PackedScene::3253767895970175850::1796035881::0::1::::<><><>0<>0<><>::uid://cbfj8x6yxtq32::::res://assets/images/hdr/LevelSky.hdr<>uid://dkv081yb17o7j::::res://scenes/level/level-base.gd<>uid://diiqqw6341r72::::res://scenes/hud/hud.tscn<>uid://dvxhdoqb1xwpm::::res://assets/audio/music/Adventures in Adventureland.mp3<>uid://cgnfsivumhmys::::res://assets/audio/music/Lord of the Rangs.mp3
-::res://scenes/main/::1796035535
-main.gd::GDScript::7787867539681962532::1796035405::0::1::::<>Control<><>0<>0<><>::
-main.tscn::PackedScene::1997044498255591860::1796035535::0::1::::<><><>0<>0<><>::uid://di7rbm5bu141m::::res://scenes/main/main.gd<>uid://g0bdky50wv6w::::res://assets/images/BG_2D.jpeg<>uid://c0rohuud0ny0h::::res://assets/audio/music/Boogie Party.mp3<>uid://cxjykk8513y8::::res://assets/images/GrannyPose-removebg-preview.png
+::res://scenes/main/::1796125939
+main.gd::GDScript::7787867539681962532::1796125306::0::1::::<>Control<><>0<>0<><>::
+main.tscn::PackedScene::1997044498255591860::1796125939::0::1::::<><><>0<>0<><>::uid://di7rbm5bu141m::::res://scenes/main/main.gd<>uid://g0bdky50wv6w::::res://assets/images/BG_2D.jpeg<>uid://c0rohuud0ny0h::::res://assets/audio/music/Boogie Party.mp3<>uid://bjyma426mefft::::res://scenes/typography/typography.tscn<>uid://cxjykk8513y8::::res://assets/images/GrannyPose-removebg-preview.png<>uid://jj87ywaob8wm::::res://scenes/floating_start/floating_stars.tscn
+::res://scenes/typography/::1796037920
+typography.tscn::PackedScene::3068395512757595473::1796037920::0::1::::<><><>0<>0<><>::

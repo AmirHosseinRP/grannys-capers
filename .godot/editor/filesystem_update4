@@ -1,2 +1,3 @@
-res://scenes/typography/typography.tscn
 res://scenes/main/main.tscn
+res://scenes/main/main.gd
+res://scenes/floating_start/floating_stars.tscn
