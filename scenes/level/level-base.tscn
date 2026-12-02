@@ -5,6 +5,8 @@
 [ext_resource type="PackedScene" uid="uid://diiqqw6341r72" path="res://scenes/hud/hud.tscn" id="2_bgw71"]
 [ext_resource type="AudioStream" uid="uid://dvxhdoqb1xwpm" path="res://assets/audio/music/Adventures in Adventureland.mp3" id="4_lmtt4"]
 [ext_resource type="AudioStream" uid="uid://cgnfsivumhmys" path="res://assets/audio/music/Lord of the Rangs.mp3" id="5_ooqsx"]
+[ext_resource type="PackedScene" uid="uid://mvo16158h458" path="res://scenes/platforms/test_platform.tscn" id="6_qjfcp"]
+[ext_resource type="PackedScene" uid="uid://dgbw4qxpotdm" path="res://scenes/granny/granny.tscn" id="7_jjupt"]
 
 [sub_resource type="PanoramaSkyMaterial" id="PanoramaSkyMaterial_bgw71"]
 panorama = ExtResource("1_5ufo3")
@@ -42,4 +44,8 @@ stream = SubResource("AudioStreamRandomizer_txgif")
 volume_db = -10.0
 autoplay = true
 
-[node name="Camera3D" type="Camera3D" parent="." unique_id=232876505]
+[node name="TestPlatform" parent="." unique_id=1179181503 instance=ExtResource("6_qjfcp")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.19299698, 1.4255904, -0.78200674)
+
+[node name="Granny" parent="." unique_id=1542067616 instance=ExtResource("7_jjupt")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 9.657253, 0)

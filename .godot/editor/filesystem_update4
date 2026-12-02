@@ -1,3 +1,7 @@
-res://scenes/main/main.tscn
-res://scenes/main/main.gd
-res://scenes/floating_start/floating_stars.tscn
+res://scenes/platforms/test_platform.tscn
+res://scenes/level/level-base.tscn
+res://scenes/granny/granny.tscn
+res://scenes/granny/granny.gd
+res://resources/high-scores.gd
+res://classes/granny-utils.gd
+res://globals/game-manager.gd

@@ -1,0 +1,26 @@
+[gd_scene format=3 uid="uid://mvo16158h458"]
+
+[ext_resource type="Texture2D" uid="uid://bj7kko0845pq3" path="res://assets/images/textures/kenney_prototype-textures/PNG/Light/texture_07.png" id="1_igoej"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_pdamp"]
+albedo_color = Color(0, 0.36078432, 0.17254902, 1)
+albedo_texture = ExtResource("1_igoej")
+uv1_triplanar = true
+
+[sub_resource type="PlaneMesh" id="PlaneMesh_blt1j"]
+material = SubResource("StandardMaterial3D_pdamp")
+size = Vector2(50, 50)
+
+[sub_resource type="WorldBoundaryShape3D" id="WorldBoundaryShape3D_blt1j"]
+
+[node name="TestPlatform" type="Node3D" unique_id=1179181503]
+
+[node name="StaticBody3D" type="StaticBody3D" parent="." unique_id=1293116901]
+collision_mask = 0
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="StaticBody3D" unique_id=78211230]
+mesh = SubResource("PlaneMesh_blt1j")
+skeleton = NodePath("../..")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="StaticBody3D" unique_id=664318522]
+shape = SubResource("WorldBoundaryShape3D_blt1j")
