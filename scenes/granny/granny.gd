@@ -12,6 +12,7 @@ const GRAVITY: float = 30.0
 @export var air_control_factor: float = 0.7
 
 var can_double_jump: bool = false
+var is_moving: bool = false
 
 
 func _physics_process(delta: float) -> void:
@@ -30,29 +31,34 @@ func handle_gravity(delta: float) -> void:
 
 
 func handle_input(delta: float) -> void:
-	handle_rotation(delta)
-	handle_movement()
+	var rotating: bool = handle_rotation(delta)
+	var moving: bool = handle_movement()
+
+	is_moving = rotating || moving
 
 
-func handle_movement() -> void:
+func handle_movement() -> bool:
 	var input: float = Input.get_axis("move_backward", "move_forward")
 
 	if is_equal_approx(input, 0.0):
 		velocity.x = 0.0
 		velocity.z = 0.0
-		return
+		return false
 
 	var direction: Vector3 = transform.basis.z * input
-
 	var speed: float = movement_speed if is_on_floor() else movement_speed * air_control_factor
 
 	velocity.x = direction.x * speed
 	velocity.z = direction.z * speed
 
+	return true
 
-func handle_rotation(delta: float) -> void:
+
+func handle_rotation(delta: float) -> bool:
 	var input: float = Input.get_axis("move_right", "move_left")
 	rotate_y(input * rotation_speed * delta)
+
+	return !is_equal_approx(input, 0.0)
 
 
 func handle_jump() -> void:

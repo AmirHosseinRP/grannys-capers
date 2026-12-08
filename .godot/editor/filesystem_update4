@@ -1,7 +1,0 @@
-res://scenes/platforms/test_platform.tscn
-res://scenes/level/level-base.tscn
-res://scenes/granny/granny.tscn
-res://scenes/granny/granny.gd
-res://resources/high-scores.gd
-res://classes/granny-utils.gd
-res://globals/game-manager.gd

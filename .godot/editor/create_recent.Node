@@ -1,3 +1,4 @@
+AnimationTree
 Label3D
 CollisionShape3D
 Camera3D
@@ -6,6 +7,5 @@ CharacterBody3D
 StaticBody3D
 MeshInstance3D
 GPUParticles2D
-AnimationTree
 AnimationPlayer
 Label

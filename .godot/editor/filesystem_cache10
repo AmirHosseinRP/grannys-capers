@@ -1,5 +1,5 @@
 78098b89c88a74ebe8c20117b8754620
-::res://::1796194590
+::res://::1796730658
 icon.svg::CompressedTexture2D::8116842358924895146::1749023754::1796032223::1::::<><><>0<>0<>02755907e2a66c178f27b48fcc5e9e02<>res://.godot/imported/icon.svg-218a8f2b3041327d8a5756f3a245f83b.ctex::
 ::res://addons/::1796033979
 ::res://addons/pretty-gd/::1796033979
@@ -55,7 +55,7 @@ texture_10.png::CompressedTexture2D::1046310354027900980::1796194856::1796194858
 texture_11.png::CompressedTexture2D::4287196927315721900::1796194856::1796194859::1::::<><><>0<>0<>470b7fb30acc4da27c2d014214706b57<>res://.godot/imported/texture_11.png-7d900664307f4b63c4f4582cb457511c.ctex::
 texture_12.png::CompressedTexture2D::2229986712003976812::1796194856::1796194859::1::::<><><>0<>0<>f097d99285999a815c4eca2e3ae4af44<>res://.godot/imported/texture_12.png-b030163dd1931d07bf6c18f8c6a7add6.ctex::
 texture_13.png::CompressedTexture2D::6911575204280182437::1796194856::1796194859::1::::<><><>0<>0<>c562df2efe1f66102e8a08971626f176<>res://.godot/imported/texture_13.png-4b5ec5b6db072e06d102b7e2dbb536c3.ctex::
-::res://assets/images/textures/kenney_prototype-textures/PNG/Light/::1796194859
+::res://assets/images/textures/kenney_prototype-textures/PNG/Light/::1796195423
 texture_01.png::CompressedTexture2D::3176995240164419760::1796194856::1796194858::1::::<><><>0<>0<>9f54577ca5d2587f60bc0f1922373ce1<>res://.godot/imported/texture_01.png-5812b2a657e7960fe70bd18d3339ee1a.ctex::
 texture_02.png::CompressedTexture2D::4810515345412956716::1796194856::1796194859::1::::<><><>0<>0<>4d0547f4a308e82690a3e6e2f82f8f91<>res://.godot/imported/texture_02.png-12c80f834d1cf5e8e076292cc028240d.ctex::
 texture_03.png::CompressedTexture2D::5272346170858194297::1796194856::1796194859::1::::<><><>0<>0<>8a323e2595c97459fa9bf56d9895ff3f<>res://.godot/imported/texture_03.png-9e3934eb8660c9248e324de2c470700f.ctex::
@@ -128,31 +128,34 @@ texture_13.svg::CompressedTexture2D::8151208966104532922::1796194856::1796194857
 ::res://assets/models/::1796194776
 ::res://assets/models/granny/::1796194844
 Granny.glb::PackedScene::6258699251322138501::1796194834::1796194843::1::::<><><>0<>0<>52b379ca18b6b91c21353ee9e7574ac0<>res://.godot/imported/Granny.glb-8cab6d67dd0512ba94654d9d4ba0ae00.scn::uid://cgq7kg78mrm7p::::res://assets/models/granny/Granny_FitnessGrandma_diffuse.jpg<>uid://c2vbqylaj4w8b::::res://assets/models/granny/Granny_FitnessGrandma_normal.jpg<>uid://dj1u7qvp1wxk3::::res://assets/models/granny/Granny_FitnessGrandma_FaceAnimMap.png
-Granny_FitnessGrandma_spec.jpg::CompressedTexture2D::2590094167425871080::1796194834::1796194835::1::::<><><>0<>0<>542308478bc2bb1cfa7ca12bb59d6e9f<>res://.godot/imported/Granny_FitnessGrandma_spec.jpg-b7d05731ae994e8a717ed606e06a7ae0.ctex::
-Granny_FitnessGrandma_normal.jpg::CompressedTexture2D::6711382645710022003::1796194835::1796194844::1::::<><><>0<>0<>daae2782cfeb8ef8f313d90098dd8a42<>res://.godot/imported/Granny_FitnessGrandma_normal.jpg-ec043902bafdb9fcf1698eded15b9c07.s3tc.ctex::
 Granny_FitnessGrandma_diffuse.jpg::CompressedTexture2D::5228965641076858983::1796194837::1796194844::1::::<><><>0<>0<>87e8951d9e34824d9423f689b530cb0b<>res://.godot/imported/Granny_FitnessGrandma_diffuse.jpg-c8a7368791a244f105233f3852cc83fd.s3tc.ctex::
 Granny_FitnessGrandma_FaceAnimMap.png::CompressedTexture2D::7845907824219097532::1796194839::1796194844::1::::<><><>0<>0<>3dcc4346e4bc08eee7875556520b18be<>res://.godot/imported/Granny_FitnessGrandma_FaceAnimMap.png-461dce6a9b19bd27882e9b8dd1a5ac73.s3tc.ctex::
-::res://classes/::1796032079
-granny-utils.gd::GDScript::6644533540729907616::1750855892::0::1::::GrannyUtils<>RefCounted<><>0<>0<><>::
-::res://globals/::1796035494
-game-manager.gd::GDScript::4841506288047898381::1796035494::0::1::::<>Node<><>0<>0<><>::
+Granny_FitnessGrandma_normal.jpg::CompressedTexture2D::6711382645710022003::1796194835::1796194844::1::::<><><>0<>0<>daae2782cfeb8ef8f313d90098dd8a42<>res://.godot/imported/Granny_FitnessGrandma_normal.jpg-ec043902bafdb9fcf1698eded15b9c07.s3tc.ctex::
+Granny_FitnessGrandma_spec.jpg::CompressedTexture2D::2590094167425871080::1796194834::1796194835::1::::<><><>0<>0<>542308478bc2bb1cfa7ca12bb59d6e9f<>res://.godot/imported/Granny_FitnessGrandma_spec.jpg-b7d05731ae994e8a717ed606e06a7ae0.ctex::
+::res://classes/::1796214202
+granny-utils.gd::GDScript::6644533540729907616::1796214202::0::1::::GrannyUtils<>RefCounted<><>0<>0<><>::
+::res://globals/::1796214214
+game-manager.gd::GDScript::4841506288047898381::1796214214::0::1::::<>Node<><>0<>0<><>::
 signal-hub.gd::GDScript::4905435906850129744::1750856202::0::1::::<>Node<><>0<>0<><>::
-::res://resources/::1796032135
+::res://resources/::1796214158
 high-score.gd::GDScript::7607514170343131357::1749045531::0::1::::HighScore<>Resource<><>0<>0<><>::
-high-scores.gd::GDScript::85427351559090885::1749045522::0::1::::HighScores<>Resource<><>0<>0<><>::
-::res://scenes/::1796195106
+high-scores.gd::GDScript::85427351559090885::1796214158::0::1::::HighScores<>Resource<><>0<>0<><>::
+::res://scenes/::1796195597
 ::res://scenes/floating_start/::1796129045
 floating_stars.tscn::PackedScene::652341093259966948::1796129044::0::1::::<><><>0<>0<><>::uid://dvhn2u120m5f4::::res://assets/images/textures/dot.png
+::res://scenes/granny/::1796458770
+granny.gd::GDScript::4035492350936675989::1796457985::0::1::::Granny<>CharacterBody3D<><>0<>0<><>::
+granny.tscn::PackedScene::223054350856786942::1796458770::0::1::::<><><>0<>0<><>::uid://cgq7kg78mrm7p::::res://assets/models/granny/Granny_FitnessGrandma_diffuse.jpg<>uid://bxq277wmmbrtd::::res://scenes/granny/granny.gd<>uid://c2vbqylaj4w8b::::res://assets/models/granny/Granny_FitnessGrandma_normal.jpg<>uid://dj1u7qvp1wxk3::::res://assets/models/granny/Granny_FitnessGrandma_FaceAnimMap.png
 ::res://scenes/hud/::1796032154
 hud.gd::GDScript::3673489168199257680::1750849584::0::1::::<>Control<><>0<>0<><>::
 hud.tscn::PackedScene::7738289071517410559::1750849588::0::1::::<><><>0<>0<><>::uid://bslp3hmi6b0do::::res://Scenes/Hud/Hud.gd
-::res://scenes/level/::1796035881
+::res://scenes/level/::1796197720
 level-base.gd::GDScript::7906080679076770369::1796035564::0::1::::<>Node<><>0<>0<><>::
-level-base.tscn::PackedScene::3253767895970175850::1796035881::0::1::::<><><>0<>0<><>::uid://cbfj8x6yxtq32::::res://assets/images/hdr/LevelSky.hdr<>uid://dkv081yb17o7j::::res://scenes/level/level-base.gd<>uid://diiqqw6341r72::::res://scenes/hud/hud.tscn<>uid://dvxhdoqb1xwpm::::res://assets/audio/music/Adventures in Adventureland.mp3<>uid://cgnfsivumhmys::::res://assets/audio/music/Lord of the Rangs.mp3
+level-base.tscn::PackedScene::3253767895970175850::1796197720::0::1::::<><><>0<>0<><>::uid://cbfj8x6yxtq32::::res://assets/images/hdr/LevelSky.hdr<>uid://dkv081yb17o7j::::res://scenes/level/level-base.gd<>uid://diiqqw6341r72::::res://scenes/hud/hud.tscn<>uid://dvxhdoqb1xwpm::::res://assets/audio/music/Adventures in Adventureland.mp3<>uid://cgnfsivumhmys::::res://assets/audio/music/Lord of the Rangs.mp3<>uid://mvo16158h458::::res://scenes/platforms/test_platform.tscn<>uid://dgbw4qxpotdm::::res://scenes/granny/granny.tscn
 ::res://scenes/main/::1796129145
 main.gd::GDScript::7787867539681962532::1796125306::0::1::::<>Control<><>0<>0<><>::
 main.tscn::PackedScene::1997044498255591860::1796129145::0::1::::<><><>0<>0<><>::uid://di7rbm5bu141m::::res://scenes/main/main.gd<>uid://g0bdky50wv6w::::res://assets/images/BG_2D.jpeg<>uid://c0rohuud0ny0h::::res://assets/audio/music/Boogie Party.mp3<>uid://bjyma426mefft::::res://scenes/typography/typography.tscn<>uid://cxjykk8513y8::::res://assets/images/GrannyPose-removebg-preview.png<>uid://jj87ywaob8wm::::res://scenes/floating_start/floating_stars.tscn
-::res://scenes/platforms/::1796195320
-test_platform.tscn::PackedScene::886516194828142489::1796195320::0::1::::<><><>0<>0<><>::
+::res://scenes/platforms/::1796198948
+test_platform.tscn::PackedScene::886516194828142489::1796198948::0::1::::<><><>0<>0<><>::uid://bj7kko0845pq3::::res://assets/images/textures/kenney_prototype-textures/PNG/Light/texture_07.png
 ::res://scenes/typography/::1796037920
 typography.tscn::PackedScene::3068395512757595473::1796037920::0::1::::<><><>0<>0<><>::
