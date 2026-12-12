@@ -1,0 +1,5 @@
+res://scenes/pick_up/pick_up.tscn
+res://scenes/effects/pick_up_stats/pick_up_stats.tscn
+res://scenes/pick_up/gem.tscn
+res://scenes/level/level-base.tscn
+res://scenes/pick_up/coin.tscn

@@ -1,0 +1,15 @@
+[gd_scene format=3 uid="uid://3ikkw6gqt3k7"]
+
+[ext_resource type="PackedScene" uid="uid://0xep44dcgmx5" path="res://scenes/pick_up/pick_up.tscn" id="1_mxt02"]
+[ext_resource type="PackedScene" uid="uid://coph6ij334258" path="res://assets/models/platformer/jewel.glb" id="2_wceg0"]
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_uy22o"]
+radius = 0.2
+
+[node name="Gem" unique_id=1870016815 instance=ExtResource("1_mxt02")]
+
+[node name="CollisionShape3D" parent="." index="0" unique_id=39013853]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.19343916, 0)
+shape = SubResource("SphereShape3D_uy22o")
+
+[node name="jewel2" parent="Visuals" parent_id_path=PackedInt32Array(1196147990) index="0" unique_id=1833076724 instance=ExtResource("2_wceg0")]

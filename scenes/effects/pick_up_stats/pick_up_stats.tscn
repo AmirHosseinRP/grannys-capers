@@ -1,0 +1,42 @@
+[gd_scene format=3 uid="uid://dww3r1wi4sl3n"]
+
+[ext_resource type="Texture2D" uid="uid://dvhn2u120m5f4" path="res://assets/images/textures/dot.png" id="1_rhlm1"]
+
+[sub_resource type="Curve" id="Curve_u2d5p"]
+_data = [Vector2(0, 0), 0.0, 0.0, 0, 0, Vector2(0.6049383, 1), 0.0, 0.0, 0, 0, Vector2(1, 0), 0.0, 0.0, 0, 0]
+point_count = 3
+
+[sub_resource type="CurveTexture" id="CurveTexture_16t8h"]
+curve = SubResource("Curve_u2d5p")
+
+[sub_resource type="ParticleProcessMaterial" id="ParticleProcessMaterial_u2d5p"]
+direction = Vector3(0, 1, 0)
+spread = 3.0
+initial_velocity_min = 0.19999999
+initial_velocity_max = 0.5
+gravity = Vector3(0, 0.2, 0)
+scale_min = 0.099999994
+scale_max = 0.39999998
+scale_curve = SubResource("CurveTexture_16t8h")
+color = Color(0, 0.91764706, 0.91764706, 1)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_rhlm1"]
+transparency = 1
+blend_mode = 1
+shading_mode = 0
+disable_ambient_light = true
+disable_fog = true
+vertex_color_use_as_albedo = true
+albedo_texture = ExtResource("1_rhlm1")
+billboard_mode = 2
+billboard_keep_scale = true
+
+[sub_resource type="QuadMesh" id="QuadMesh_u6tbw"]
+material = SubResource("StandardMaterial3D_rhlm1")
+size = Vector2(0.3, 0.3)
+
+[node name="PickUpStats" type="GPUParticles3D" unique_id=1886989519]
+amount = 32
+lifetime = 2.0
+process_material = SubResource("ParticleProcessMaterial_u2d5p")
+draw_pass_1 = SubResource("QuadMesh_u6tbw")

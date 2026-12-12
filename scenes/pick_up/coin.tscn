@@ -1,0 +1,15 @@
+[gd_scene format=3 uid="uid://boxmxmm72w5mp"]
+
+[ext_resource type="PackedScene" uid="uid://0xep44dcgmx5" path="res://scenes/pick_up/pick_up.tscn" id="1_poo6i"]
+[ext_resource type="PackedScene" uid="uid://bh4a3pgwp5ra5" path="res://assets/models/platformer/coin-gold.glb" id="2_n4sg5"]
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_uy22o"]
+radius = 0.23
+
+[node name="Coin" unique_id=1870016815 instance=ExtResource("1_poo6i")]
+
+[node name="CollisionShape3D" parent="." index="0" unique_id=39013853]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.20418566, 0)
+shape = SubResource("SphereShape3D_uy22o")
+
+[node name="coin-gold2" parent="Visuals" parent_id_path=PackedInt32Array(1196147990) index="0" unique_id=1071211990 instance=ExtResource("2_n4sg5")]

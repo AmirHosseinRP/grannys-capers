@@ -1,0 +1,80 @@
+[gd_scene format=3 uid="uid://0xep44dcgmx5"]
+
+[ext_resource type="PackedScene" uid="uid://dww3r1wi4sl3n" path="res://scenes/effects/pick_up_stats/pick_up_stats.tscn" id="2_uw307"]
+
+[sub_resource type="Animation" id="Animation_uw307"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Visuals:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector3(0, 0, 0)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Visuals:rotation")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector3(0, 0, 0)]
+}
+
+[sub_resource type="Animation" id="Animation_fgcvs"]
+resource_name = "spin"
+loop_mode = 1
+step = 0.1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Visuals:position")
+tracks/0/interp = 2
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.4, 0.6, 1, 1.2208333, 1.6208334, 1.9208333),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1),
+"update": 0,
+"values": [Vector3(0, 0, 0), Vector3(0, 0.2, 0), Vector3(0, 0.2, 0), Vector3(0, 0, 0), Vector3(0, 0.034906585, 0), Vector3(0, 0.034906585, 0), Vector3(0, 0, 0)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Visuals:rotation")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 1),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector3(0, 0, 0), Vector3(0, 6.2831855, 0)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_uy22o"]
+_data = {
+&"RESET": SubResource("Animation_uw307"),
+&"spin": SubResource("Animation_fgcvs")
+}
+
+[node name="PickUp" type="Area3D" unique_id=1870016815]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=39013853]
+
+[node name="Effects" type="AudioStreamPlayer3D" parent="." unique_id=1531567028]
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=388866600]
+libraries/ = SubResource("AnimationLibrary_uy22o")
+autoplay = &"spin"
+
+[node name="Visuals" type="Node3D" parent="." unique_id=1196147990]
+
+[node name="PickUpStats" parent="." unique_id=1886989519 instance=ExtResource("2_uw307")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.4314956, 0)

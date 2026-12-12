@@ -5,7 +5,7 @@
 [ext_resource type="AudioStream" uid="uid://c0rohuud0ny0h" path="res://assets/audio/music/Boogie Party.mp3" id="2_qtv3y"]
 [ext_resource type="PackedScene" uid="uid://bjyma426mefft" path="res://scenes/typography/typography.tscn" id="3_6q06x"]
 [ext_resource type="Texture2D" uid="uid://cxjykk8513y8" path="res://assets/images/GrannyPose-removebg-preview.png" id="4_i3fi7"]
-[ext_resource type="PackedScene" uid="uid://jj87ywaob8wm" path="res://scenes/floating_start/floating_stars.tscn" id="6_ow5a4"]
+[ext_resource type="PackedScene" uid="uid://jj87ywaob8wm" path="res://scenes/effects/floating_stars/floating_stars.tscn" id="6_ow5a4"]
 
 [sub_resource type="LabelSettings" id="LabelSettings_6q06x"]
 font_size = 48

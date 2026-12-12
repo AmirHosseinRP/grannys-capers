@@ -7,6 +7,8 @@
 [ext_resource type="AudioStream" uid="uid://cgnfsivumhmys" path="res://assets/audio/music/Lord of the Rangs.mp3" id="5_ooqsx"]
 [ext_resource type="PackedScene" uid="uid://mvo16158h458" path="res://scenes/platforms/test_platform.tscn" id="6_qjfcp"]
 [ext_resource type="PackedScene" uid="uid://dgbw4qxpotdm" path="res://scenes/granny/granny.tscn" id="7_jjupt"]
+[ext_resource type="PackedScene" uid="uid://3ikkw6gqt3k7" path="res://scenes/pick_up/gem.tscn" id="8_frfjy"]
+[ext_resource type="PackedScene" uid="uid://boxmxmm72w5mp" path="res://scenes/pick_up/coin.tscn" id="9_1jbjt"]
 
 [sub_resource type="PanoramaSkyMaterial" id="PanoramaSkyMaterial_bgw71"]
 panorama = ExtResource("1_5ufo3")
@@ -49,3 +51,11 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.19299698, 1.4255904, -0.78
 
 [node name="Granny" parent="." unique_id=1542067616 instance=ExtResource("7_jjupt")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 9.657253, 0)
+
+[node name="PickUps" type="Node" parent="." unique_id=126342586]
+
+[node name="Gem" parent="PickUps" unique_id=1870016815 instance=ExtResource("8_frfjy")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.5706158, 12.967961)
+
+[node name="Coin" parent="PickUps" unique_id=1202232300 instance=ExtResource("9_1jbjt")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6.000994, 1.5634344, -0.19416761)
