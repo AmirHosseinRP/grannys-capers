@@ -1,5 +1,10 @@
 res://scenes/pick_up/pick_up.tscn
-res://scenes/effects/pick_up_stats/pick_up_stats.tscn
-res://scenes/pick_up/gem.tscn
-res://scenes/level/level-base.tscn
-res://scenes/pick_up/coin.tscn
+res://scenes/pick_up/pick_up.gd
+res://scenes/pickup/pick_up.tscn
+res://scenes/pickup/pick_up.gd
+res://scenes/pickup/pickup.tscn
+res://scenes/pickup/pickup.gd
+res://scenes/pickup/coin.tscn
+res://scenes/pickup/gem.tscn
+res://scenes/granny/granny.tscn
+res://classes/pickup_scores.gd

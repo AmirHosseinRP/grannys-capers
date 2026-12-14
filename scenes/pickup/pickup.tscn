@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://0xep44dcgmx5"]
 
-[ext_resource type="PackedScene" uid="uid://dww3r1wi4sl3n" path="res://scenes/effects/pick_up_stats/pick_up_stats.tscn" id="2_uw307"]
+[ext_resource type="Script" uid="uid://7fiv8ow8mtsk" path="res://scenes/pickup/pickup.gd" id="1_4yg4j"]
+[ext_resource type="PackedScene" uid="uid://dww3r1wi4sl3n" path="res://scenes/effects/pick_up_stats/pick_up_stats.tscn" id="2_wktyk"]
 
 [sub_resource type="Animation" id="Animation_uw307"]
 length = 0.001
@@ -64,7 +65,10 @@ _data = {
 &"spin": SubResource("Animation_fgcvs")
 }
 
-[node name="PickUp" type="Area3D" unique_id=1870016815]
+[node name="Pickup" type="Area3D" unique_id=1870016815]
+collision_layer = 0
+collision_mask = 2
+script = ExtResource("1_4yg4j")
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=39013853]
 
@@ -76,5 +80,8 @@ autoplay = &"spin"
 
 [node name="Visuals" type="Node3D" parent="." unique_id=1196147990]
 
-[node name="PickUpStats" parent="." unique_id=1886989519 instance=ExtResource("2_uw307")]
+[node name="PickUpStats" parent="." unique_id=1886989519 instance=ExtResource("2_wktyk")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.4314956, 0)
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]
+[connection signal="finished" from="Effects" to="." method="_on_effects_finished"]
