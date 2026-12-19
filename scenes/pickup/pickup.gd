@@ -28,4 +28,5 @@ func collect() -> void:
 func _on_body_entered(body: Node3D) -> void:
 	if body is Granny:
 		disable()
+		SignalHub.emit_pickup_collected(self)
 		collect()

@@ -1,3 +1,7 @@
+Label
+TextureRect
+HBoxContainer
+PanelContainer
 Node
 GPUParticles3D
 Node3D
@@ -9,7 +13,3 @@ MeshInstance3D
 AnimationTree
 Label3D
 Camera3D
-CharacterBody3D
-StaticBody3D
-GPUParticles2D
-Label

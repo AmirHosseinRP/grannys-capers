@@ -1,8 +1,23 @@
-[gd_scene load_steps=2 format=3 uid="uid://diiqqw6341r72"]
+[gd_scene format=3 uid="uid://diiqqw6341r72"]
 
-[ext_resource type="Script" uid="uid://bslp3hmi6b0do" path="res://Scenes/Hud/Hud.gd" id="1_ysf55"]
+[ext_resource type="Script" uid="uid://bslp3hmi6b0do" path="res://scenes/hud/hud.gd" id="1_ysf55"]
+[ext_resource type="Texture2D" uid="uid://50lw50i0lwmk" path="res://assets/images/textures/kenney_prototype-textures/Items/jewel.png" id="2_0bx4p"]
+[ext_resource type="Texture2D" uid="uid://d10e812qr3xe7" path="res://assets/images/textures/kenney_prototype-textures/Items/coin-gold.png" id="2_cgeww"]
+[ext_resource type="FontFile" uid="uid://c3844posdmli7" path="res://assets/fonts/LuckiestGuy-Regular.ttf" id="3_c45xl"]
 
-[node name="Hud" type="Control"]
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_0bx4p"]
+content_margin_left = 24.0
+content_margin_top = 12.0
+content_margin_right = 24.0
+content_margin_bottom = 12.0
+bg_color = Color(0.14363319, 6.545782e-06, 0.6242058, 0.60784316)
+corner_detail = 1
+
+[sub_resource type="LabelSettings" id="LabelSettings_c45xl"]
+font = ExtResource("3_c45xl")
+font_size = 32
+
+[node name="Hud" type="Control" unique_id=224301247]
 process_mode = 3
 layout_mode = 3
 anchors_preset = 15
@@ -11,3 +26,67 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 script = ExtResource("1_ysf55")
+
+[node name="Panel" type="PanelContainer" parent="." unique_id=988399568]
+layout_mode = 1
+anchors_preset = 10
+anchor_right = 1.0
+grow_horizontal = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_0bx4p")
+
+[node name="HBox" type="HBoxContainer" parent="Panel" unique_id=1852931499]
+layout_mode = 2
+size_flags_horizontal = 8
+theme_override_constants/separation = 18
+
+[node name="HBoxGem" type="HBoxContainer" parent="Panel/HBox" unique_id=1142955347]
+layout_mode = 2
+
+[node name="TextureRect" type="TextureRect" parent="Panel/HBox/HBoxGem" unique_id=158719917]
+custom_minimum_size = Vector2(64, 64)
+layout_mode = 2
+texture = ExtResource("2_0bx4p")
+expand_mode = 2
+stretch_mode = 4
+
+[node name="GemsLabel" type="Label" parent="Panel/HBox/HBoxGem" unique_id=211601413]
+layout_mode = 2
+text = "0/99"
+label_settings = SubResource("LabelSettings_c45xl")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="HBoxCoin" type="HBoxContainer" parent="Panel/HBox" unique_id=858386910]
+layout_mode = 2
+
+[node name="TextureRect" type="TextureRect" parent="Panel/HBox/HBoxCoin" unique_id=323447827]
+custom_minimum_size = Vector2(64, 64)
+layout_mode = 2
+texture = ExtResource("2_cgeww")
+expand_mode = 2
+stretch_mode = 4
+
+[node name="CoinsLabel" type="Label" parent="Panel/HBox/HBoxCoin" unique_id=492726268]
+layout_mode = 2
+text = "0/99"
+label_settings = SubResource("LabelSettings_c45xl")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="HBoxKey" type="HBoxContainer" parent="Panel/HBox" unique_id=1371714448]
+visible = false
+layout_mode = 2
+
+[node name="TextureRect" type="TextureRect" parent="Panel/HBox/HBoxKey" unique_id=339446922]
+custom_minimum_size = Vector2(64, 64)
+layout_mode = 2
+texture = ExtResource("2_cgeww")
+expand_mode = 2
+stretch_mode = 4
+
+[node name="Label" type="Label" parent="Panel/HBox/HBoxKey" unique_id=844663857]
+layout_mode = 2
+text = "0/99"
+label_settings = SubResource("LabelSettings_c45xl")
+horizontal_alignment = 1
+vertical_alignment = 1

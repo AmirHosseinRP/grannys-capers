@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://0a15crtbpb1f"]
+
+[ext_resource type="Script" uid="uid://dkjpmxtsu4og6" path="res://scenes/pickup_tracker/pickup_tracker.gd" id="1_o1wpk"]
+
+[node name="PickupTracker" type="Node" unique_id=588850714]
+script = ExtResource("1_o1wpk")
