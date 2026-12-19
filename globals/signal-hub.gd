@@ -2,6 +2,7 @@ extends Node
 
 signal pickup_collected(pickup: Pickup)
 signal pickup_score_updated(scores: PickupScores)
+signal all_gems_collected()
 
 
 func emit_pickup_collected(pickup: Pickup) -> void:
@@ -10,3 +11,7 @@ func emit_pickup_collected(pickup: Pickup) -> void:
 
 func emit_pickup_score_updated(scores: PickupScores) -> void:
 	pickup_score_updated.emit(scores)
+
+
+func emit_all_gems_collected() -> void:
+	all_gems_collected.emit()

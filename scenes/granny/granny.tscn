@@ -7550,7 +7550,7 @@ _data = {
 }
 
 [sub_resource type="CapsuleShape3D" id="CapsuleShape3D_blt1j"]
-radius = 0.17773438
+radius = 0.318
 height = 1.6977692
 
 [sub_resource type="AnimationNodeAnimation" id="AnimationNodeAnimation_smurm"]

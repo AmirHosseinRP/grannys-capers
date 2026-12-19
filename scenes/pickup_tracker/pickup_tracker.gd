@@ -14,6 +14,7 @@ func _ready() -> void:
 			match child.pickup_type:
 				Pickup.PickupType.Gem:
 					pickup_scores.total_gems += 1
+
 				Pickup.PickupType.Coin:
 					pickup_scores.total_coins += 1
 
@@ -24,6 +25,10 @@ func _on_pickup_collected(pickup: Pickup) -> void:
 	match pickup.pickup_type:
 		Pickup.PickupType.Gem:
 			pickup_scores.gems_count += 1
+
+			if pickup_scores.all_gems_collected():
+				SignalHub.emit_all_gems_collected()
+
 		Pickup.PickupType.Coin:
 			pickup_scores.coins_count += 1
 

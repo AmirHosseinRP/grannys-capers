@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://c6s0iu6kjw1us"]
+
+[ext_resource type="PackedScene" uid="uid://0xep44dcgmx5" path="res://scenes/pickup/pickup.tscn" id="1_ddhnp"]
+[ext_resource type="Script" uid="uid://dyhrgbtqs281a" path="res://scenes/pickup/key.gd" id="2_ctggu"]
+[ext_resource type="PackedScene" uid="uid://rw22wqkwfhbp" path="res://assets/models/platformer/key.glb" id="2_ell2p"]
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_ctggu"]
+radius = 0.23
+
+[node name="Key" unique_id=1870016815 instance=ExtResource("1_ddhnp")]
+monitoring = false
+script = ExtResource("2_ctggu")
+pickup_type = 1
+
+[node name="CollisionShape3D" parent="." index="0" unique_id=39013853]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.08802219, 0)
+shape = SubResource("SphereShape3D_ctggu")
+
+[node name="key2" parent="Visuals" parent_id_path=PackedInt32Array(1196147990) index="0" unique_id=374851767 instance=ExtResource("2_ell2p")]

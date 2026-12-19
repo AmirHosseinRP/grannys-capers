@@ -1,0 +1,93 @@
+[gd_scene format=3 uid="uid://bmmfc1vvnuyfq"]
+
+[ext_resource type="Texture2D" uid="uid://cbfj8x6yxtq32" path="res://assets/images/hdr/LevelSky.hdr" id="1_5ufo3"]
+[ext_resource type="Script" uid="uid://dkv081yb17o7j" path="res://scenes/level/level-base.gd" id="1_78m1b"]
+[ext_resource type="PackedScene" uid="uid://diiqqw6341r72" path="res://scenes/hud/hud.tscn" id="2_bgw71"]
+[ext_resource type="AudioStream" uid="uid://dvxhdoqb1xwpm" path="res://assets/audio/music/Adventures in Adventureland.mp3" id="4_lmtt4"]
+[ext_resource type="AudioStream" uid="uid://cgnfsivumhmys" path="res://assets/audio/music/Lord of the Rangs.mp3" id="5_ooqsx"]
+[ext_resource type="PackedScene" uid="uid://mvo16158h458" path="res://scenes/platforms/test_platform.tscn" id="6_qjfcp"]
+[ext_resource type="PackedScene" uid="uid://dgbw4qxpotdm" path="res://scenes/granny/granny.tscn" id="7_jjupt"]
+[ext_resource type="PackedScene" uid="uid://3ikkw6gqt3k7" path="res://scenes/pickup/gem.tscn" id="8_frfjy"]
+[ext_resource type="PackedScene" uid="uid://boxmxmm72w5mp" path="res://scenes/pickup/coin.tscn" id="9_1jbjt"]
+[ext_resource type="PackedScene" uid="uid://c6s0iu6kjw1us" path="res://scenes/pickup/key.tscn" id="10_250hi"]
+[ext_resource type="PackedScene" uid="uid://0a15crtbpb1f" path="res://scenes/pickup_tracker/pickup_tracker.tscn" id="10_mlswh"]
+
+[sub_resource type="PanoramaSkyMaterial" id="PanoramaSkyMaterial_bgw71"]
+panorama = ExtResource("1_5ufo3")
+energy_multiplier = 0.8
+
+[sub_resource type="Sky" id="Sky_78m1b"]
+sky_material = SubResource("PanoramaSkyMaterial_bgw71")
+
+[sub_resource type="Environment" id="Environment_3lxj6"]
+background_mode = 2
+sky = SubResource("Sky_78m1b")
+tonemap_mode = 2
+glow_enabled = true
+
+[sub_resource type="AudioStreamRandomizer" id="AudioStreamRandomizer_txgif"]
+playback_mode = 1
+streams_count = 2
+stream_0/stream = ExtResource("4_lmtt4")
+stream_1/stream = ExtResource("5_ooqsx")
+
+[node name="LevelBase" type="Node" unique_id=136490764]
+script = ExtResource("1_78m1b")
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=785915673]
+environment = SubResource("Environment_3lxj6")
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=641948156]
+transform = Transform3D(-0.866025, -0.433013, 0.25, 0, 0.5, 0.866025, -0.5, 0.75, -0.433013, 0, 0, 0)
+shadow_enabled = true
+
+[node name="Hud" parent="." unique_id=237644435 instance=ExtResource("2_bgw71")]
+
+[node name="Music" type="AudioStreamPlayer" parent="." unique_id=402594016]
+stream = SubResource("AudioStreamRandomizer_txgif")
+volume_db = -10.0
+autoplay = true
+
+[node name="TestPlatform" parent="." unique_id=1179181503 instance=ExtResource("6_qjfcp")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.19299698, 1.4255904, -0.78200674)
+
+[node name="Granny" parent="." unique_id=1542067616 instance=ExtResource("7_jjupt")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 9.657253, 0)
+
+[node name="Pickups" type="Node" parent="." unique_id=126342586]
+
+[node name="Gem" parent="Pickups" unique_id=1870016815 instance=ExtResource("8_frfjy")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7.735154, 1.5706158, 12.767503)
+
+[node name="Gem2" parent="Pickups" unique_id=532555509 instance=ExtResource("8_frfjy")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.59828186, 1.5706158, 7.1850843)
+
+[node name="Gem3" parent="Pickups" unique_id=532910393 instance=ExtResource("8_frfjy")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 13.60164, 1.5706158, -1.7354441)
+
+[node name="Coin" parent="Pickups" unique_id=1202232300 instance=ExtResource("9_1jbjt")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -15.547794, -9.320496, -0.19416714)
+
+[node name="Coin2" parent="Pickups" unique_id=780166834 instance=ExtResource("9_1jbjt")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7.663089, 1.5634344, -7.0349145)
+
+[node name="Coin3" parent="Pickups" unique_id=1335866 instance=ExtResource("9_1jbjt")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10.9003525, 1.5634344, -3.6557689)
+
+[node name="Coin4" parent="Pickups" unique_id=1859846598 instance=ExtResource("9_1jbjt")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.4838457, 1.5634344, -3.756176)
+
+[node name="Coin5" parent="Pickups" unique_id=348072908 instance=ExtResource("9_1jbjt")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8.515311, 1.5634344, 3.8136058)
+
+[node name="Coin6" parent="Pickups" unique_id=632324849 instance=ExtResource("9_1jbjt")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 13.715237, 1.5634344, 3.437799)
+
+[node name="Coin7" parent="Pickups" unique_id=1587907387 instance=ExtResource("9_1jbjt")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.4549861, 1.5634344, -9.253017)
+
+[node name="Key" parent="Pickups" unique_id=1691382437 instance=ExtResource("10_250hi")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -13, 2, -5)
+pickup_type = 0
+
+[node name="PickupTracker" parent="." unique_id=588850714 instance=ExtResource("10_mlswh")]

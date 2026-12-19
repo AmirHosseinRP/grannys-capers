@@ -7,3 +7,8 @@ res://scenes/hud/hud.tscn
 res://globals/signal-hub.gd
 res://scenes/pickup_tracker/pickup_tracker.gd
 res://scenes/hud/hud.gd
+res://scenes/pickup/pickup.tscn
+res://scenes/pickup/key.tscn
+res://scenes/pickup/key.gd
+res://scenes/pickup/pickup.gd
+res://scenes/granny/granny.tscn

@@ -15,8 +15,8 @@ func _enter_tree() -> void:
 
 
 func disable() -> void:
-	hide()
 	set_deferred("monitoring", false)
+	hide()
 
 
 func collect() -> void:
