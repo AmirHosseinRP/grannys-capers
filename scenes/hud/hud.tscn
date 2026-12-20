@@ -4,6 +4,7 @@
 [ext_resource type="Texture2D" uid="uid://50lw50i0lwmk" path="res://assets/images/textures/kenney_prototype-textures/Items/jewel.png" id="2_0bx4p"]
 [ext_resource type="Texture2D" uid="uid://d10e812qr3xe7" path="res://assets/images/textures/kenney_prototype-textures/Items/coin-gold.png" id="2_cgeww"]
 [ext_resource type="FontFile" uid="uid://c3844posdmli7" path="res://assets/fonts/LuckiestGuy-Regular.ttf" id="3_c45xl"]
+[ext_resource type="Texture2D" uid="uid://cx035unovrsy" path="res://assets/images/textures/kenney_prototype-textures/Items/key.png" id="5_mgtrf"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_0bx4p"]
 content_margin_left = 24.0
@@ -15,6 +16,9 @@ corner_detail = 1
 
 [sub_resource type="LabelSettings" id="LabelSettings_c45xl"]
 font = ExtResource("3_c45xl")
+font_size = 32
+
+[sub_resource type="LabelSettings" id="LabelSettings_mgtrf"]
 font_size = 32
 
 [node name="Hud" type="Control" unique_id=224301247]
@@ -73,20 +77,17 @@ label_settings = SubResource("LabelSettings_c45xl")
 horizontal_alignment = 1
 vertical_alignment = 1
 
-[node name="HBoxKey" type="HBoxContainer" parent="Panel/HBox" unique_id=1371714448]
-visible = false
-layout_mode = 2
-
-[node name="TextureRect" type="TextureRect" parent="Panel/HBox/HBoxKey" unique_id=339446922]
+[node name="KeyImage" type="TextureRect" parent="Panel" unique_id=394401197]
 custom_minimum_size = Vector2(64, 64)
 layout_mode = 2
-texture = ExtResource("2_cgeww")
+size_flags_horizontal = 0
+size_flags_vertical = 4
+texture = ExtResource("5_mgtrf")
 expand_mode = 2
 stretch_mode = 4
 
-[node name="Label" type="Label" parent="Panel/HBox/HBoxKey" unique_id=844663857]
+[node name="ExitLabel" type="Label" parent="Panel" unique_id=386619675]
 layout_mode = 2
-text = "0/99"
-label_settings = SubResource("LabelSettings_c45xl")
-horizontal_alignment = 1
-vertical_alignment = 1
+size_flags_horizontal = 0
+text = "Exit Now"
+label_settings = SubResource("LabelSettings_mgtrf")

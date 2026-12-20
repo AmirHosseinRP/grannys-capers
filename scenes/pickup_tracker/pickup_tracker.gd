@@ -32,4 +32,7 @@ func _on_pickup_collected(pickup: Pickup) -> void:
 		Pickup.PickupType.Coin:
 			pickup_scores.coins_count += 1
 
+		Pickup.PickupType.Key:
+			SignalHub.emit_key_collected()
+
 	SignalHub.emit_pickup_score_updated(pickup_scores)

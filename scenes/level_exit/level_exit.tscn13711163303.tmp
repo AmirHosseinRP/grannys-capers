@@ -1,0 +1,54 @@
+[gd_scene format=3 uid="uid://bamimnv7qa3o8"]
+
+[ext_resource type="Script" uid="uid://cbrg15n1cx6mp" path="res://scenes/level_exit/level_exit.gd" id="1_248o5"]
+[ext_resource type="PackedScene" uid="uid://3umxmqyeqnso" path="res://assets/models/platformer/door-rotate-large.glb" id="1_b0c3q"]
+[ext_resource type="PackedScene" uid="uid://d3frsm674t5n5" path="res://assets/models/platformer/fence-straight.glb" id="2_svhav"]
+[ext_resource type="AudioStream" uid="uid://bhkg0djyuq6xj" path="res://assets/audio/effects/242503__wrong-action.wav" id="3_pg8kh"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_blt1j"]
+size = Vector3(1.2885132, 1.8751297, 0.06842041)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_b0c3q"]
+size = Vector3(1.486145, 2.0689087, 0.8274307)
+
+[node name="LevelExit" type="Node3D" unique_id=1166549211]
+script = ExtResource("1_248o5")
+
+[node name="door-rotate-large2" parent="." unique_id=179575460 instance=ExtResource("1_b0c3q")]
+transform = Transform3D(2.5, 0, 0, 0, 2.5, 0, 0, 0, 2.5, 0, 0, -0.095359325)
+
+[node name="Area3D" type="Area3D" parent="." unique_id=1864722865]
+collision_layer = 0
+collision_mask = 2
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Area3D" unique_id=1929178345]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.0030822754, 0.97517776, 0.24102783)
+shape = SubResource("BoxShape3D_blt1j")
+
+[node name="StaticBody3D" type="StaticBody3D" parent="." unique_id=207703373]
+collision_mask = 0
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="StaticBody3D" unique_id=124548267]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.008758545, 1.0439758, -0.21824265)
+shape = SubResource("BoxShape3D_b0c3q")
+
+[node name="fence-straight2" parent="." unique_id=98506004 instance=ExtResource("2_svhav")]
+transform = Transform3D(-1.5, 0, -2.2649371e-07, 0, 1.5, 0, 2.2649371e-07, 0, -1.5, 0, 0, 0.09315252)
+
+[node name="fence-straight3" parent="." unique_id=1073601913 instance=ExtResource("2_svhav")]
+transform = Transform3D(-1.5, 0, -2.2649371e-07, 0, 1.5, 0, 2.2649371e-07, 0, -1.5, 0, 0.71420324, 0.09315252)
+
+[node name="fence-straight4" parent="." unique_id=1265870481 instance=ExtResource("2_svhav")]
+transform = Transform3D(-1.5, 0, -2.2649371e-07, 0, 1.5, 0, 2.2649371e-07, 0, -1.5, 0, 1.3704094, 0.09315252)
+
+[node name="LabelHolder" type="Node3D" parent="." unique_id=526171532]
+
+[node name="LableKey" type="Label3D" parent="LabelHolder" unique_id=167971943]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.8849602, 0.25540376)
+text = "You need the key."
+
+[node name="Effects" type="AudioStreamPlayer3D" parent="." unique_id=210035484]
+stream = ExtResource("3_pg8kh")
+
+[connection signal="body_entered" from="Area3D" to="." method="_on_area_3d_body_entered"]
+[connection signal="body_exited" from="Area3D" to="." method="_on_area_3d_body_exited"]
