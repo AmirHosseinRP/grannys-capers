@@ -25,7 +25,7 @@ func _ready() -> void:
 	continue_label.hide()
 
 
-func gameover(is_dead: bool) -> void:
+func gameover(_is_dead: bool) -> void:
 	get_tree().paused = true
 	level_complete_rect.show()
 	await get_tree().create_timer(1.0).timeout

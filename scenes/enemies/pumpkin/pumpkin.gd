@@ -39,7 +39,8 @@ func try_jump() -> void:
 	var flat_position: Vector3 = link_player.granny_pos_set_y(global_position.y)
 	var distance_to_player: float = global_position.distance_to(flat_position)
 
-	look_at(flat_position, Vector3.UP)
+	if !global_position.is_equal_approx(flat_position):
+		look_at(flat_position, Vector3.UP)
 
 	if can_jump && distance_to_player < jump_distance:
 		can_jump = false

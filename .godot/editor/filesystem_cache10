@@ -1,5 +1,5 @@
 6d3b77f294a95ad2bb592a87da89201d
-::res://::1798278990
+::res://::1798286991
 icon.svg::CompressedTexture2D::8116842358924895146::1749023754::1797932925::1::::<><><>0<>0<>a55ff22953f7ca92681ccbacbb79e816<>res://.godot/imported/icon.svg-218a8f2b3041327d8a5756f3a245f83b.ctex::
 ::res://addons/::1796033979
 ::res://addons/pretty-gd/::1796033979
@@ -15,7 +15,9 @@ coin_pickup.wav::AudioStreamWAV::2289425239719428584::1797234634::1797932929::1:
 Jewel_Collect.wav::AudioStreamWAV::4371443738690453913::1797234634::1797932929::1::::<><><>0<>0<>de03ff26432613e8b8ee207635b1a111<>res://.godot/imported/Jewel_Collect.wav-84eb8e3fc0ef63a52b98fe322df268fe.sample::
 key-appears.wav::AudioStreamWAV::711243081126925484::1797682770::1797932929::1::::<><><>0<>0<>f2f97183ebcba724a053e16b9f9eab73<>res://.godot/imported/key-appears.wav-d1abcf6b048bfaf3f220d31a4254feeb.sample::
 key_collect.ogg::AudioStreamOggVorbis::2925585145349290528::1797682770::1797932922::1::::<><><>0<>0<>ab753a15484a0b3709a80732269396f7<>res://.godot/imported/key_collect.ogg-dfb57494be23392b4ae961e02e075b35.oggvorbisstr::
-::res://assets/audio/enemies/::1798277427
+::res://assets/audio/enemies/::1798282144
+exit.wav::AudioStreamWAV::8530755172561982491::1798282144::1798282144::1::::<><><>0<>0<>4143243aa3786e7ba7450434eb830bb5<>res://.godot/imported/exit.wav-02e6756cb91a1679ec8cbb240c2f7f06.sample::
+ghost.wav::AudioStreamWAV::8886700337247063951::1798282144::1798282144::1::::<><><>0<>0<>83cfaaccaa83e078215bbcb7bc65a35b<>res://.godot/imported/ghost.wav-97b7fec5613fa2b9971079b8b74f36ac.sample::
 pumpkin.wav::AudioStreamWAV::2593737804785775765::1798277426::1798277427::1::::<><><>0<>0<>1a9a257ad4b4b1bec98ad48fffa7078f<>res://.godot/imported/pumpkin.wav-e54d2c90a0736fded7a9a03a90827164.sample::
 ::res://assets/audio/music/::1798272821
 Adventures in Adventureland.mp3::AudioStreamMP3::8681139592277320794::1756328536::1798272811::1::::<><><>0<>0<>feb80474e3bc19c624b5e375464c1f10<>res://.godot/imported/Adventures in Adventureland.mp3-0082da291122d24afa8019d8e1283804.mp3str::
@@ -139,13 +141,17 @@ texture_10.svg::CompressedTexture2D::5806014891851976278::1796194856::1797932923
 texture_11.svg::CompressedTexture2D::5174962773237921376::1796194856::1797932923::1::::<><><>0<>0<>aec1605521a6135e27d215831384d0a4<>res://.godot/imported/texture_11.svg-a0a897ad54ce2a57886200a373dc9934.ctex::
 texture_12.svg::CompressedTexture2D::7512610230729272743::1796194856::1797932923::1::::<><><>0<>0<>0209b823fda835043ad41f16a273f59a<>res://.godot/imported/texture_12.svg-854b64e544efbce62e12b3e34021bda9.ctex::
 texture_13.svg::CompressedTexture2D::8151208966104532922::1796194856::1797932923::1::::<><><>0<>0<>f73be8f094db7f02fcf1b24e2a459235<>res://.godot/imported/texture_13.svg-626814bfdec26a9d49669fee0d143f75.ctex::
-::res://assets/models/::1798277442
+::res://assets/models/::1798282082
 ::res://assets/models/granny/::1797932930
 Granny.glb::PackedScene::6258699251322138501::1796194834::1797932930::1::::<><><>0<>0<>11242dfa26a545dea388d5711709a03c<>res://.godot/imported/Granny.glb-8cab6d67dd0512ba94654d9d4ba0ae00.scn::uid://cgq7kg78mrm7p::::res://assets/models/granny/Granny_FitnessGrandma_diffuse.jpg<>uid://c2vbqylaj4w8b::::res://assets/models/granny/Granny_FitnessGrandma_normal.jpg<>uid://dj1u7qvp1wxk3::::res://assets/models/granny/Granny_FitnessGrandma_FaceAnimMap.png
 Granny_FitnessGrandma_diffuse.jpg::CompressedTexture2D::5228965641076858983::1796194837::1797932926::1::::<><><>0<>0<>e559a7b8fa8ddd45f31466110d089ef8<>res://.godot/imported/Granny_FitnessGrandma_diffuse.jpg-c8a7368791a244f105233f3852cc83fd.s3tc.ctex::
 Granny_FitnessGrandma_FaceAnimMap.png::CompressedTexture2D::7845907824219097532::1796194839::1797932926::1::::<><><>0<>0<>4f8ab55dbc3696223fadfa753e06559f<>res://.godot/imported/Granny_FitnessGrandma_FaceAnimMap.png-461dce6a9b19bd27882e9b8dd1a5ac73.s3tc.ctex::
 Granny_FitnessGrandma_normal.jpg::CompressedTexture2D::6711382645710022003::1796194835::1797932926::1::::<><><>0<>0<>5974b82350b20158c324d862e96bdedc<>res://.godot/imported/Granny_FitnessGrandma_normal.jpg-ec043902bafdb9fcf1698eded15b9c07.s3tc.ctex::
 Granny_FitnessGrandma_spec.jpg::CompressedTexture2D::2590094167425871080::1796194834::1797932924::1::::<><><>0<>0<>0fcad9dc1ab9d4c6453f3c0111995754<>res://.godot/imported/Granny_FitnessGrandma_spec.jpg-b7d05731ae994e8a717ed606e06a7ae0.ctex::
+::res://assets/models/graveyard/::1798282110
+character-ghost.glb::PackedScene::3399789650999956694::1798282109::1798282110::1::::<><><>0<>0<>5e46c4d29414ae8495ddafd5f6b5f461<>res://.godot/imported/character-ghost.glb-7c7527781e2ac7269149ed140b0108d7.scn::uid://nqgvpbq30ga6::::res://assets/models/graveyard/Textures/colormap.png
+::res://assets/models/graveyard/Textures/::1798282110
+colormap.png::CompressedTexture2D::945887605148409343::1798282109::1798282110::1::::<><><>0<>0<>19c34c1b8bfdfb42173388085b36f91c<>res://.godot/imported/colormap.png-1ad00174e3487624ac61d35c0894422c.s3tc.ctex::
 ::res://assets/models/kay/::1798277449
 Pumpkin.glb::PackedScene::1504605061119550726::1798277446::1798277449::1::::<><><>0<>0<>cf3b9bd06671f2e9a3893052d32574b1<>res://.godot/imported/Pumpkin.glb-17609d238e3577c78b5c29b4831817d1.scn::uid://db5o1xfyp6m7u::::res://assets/models/kay/Pumpkin_halloweenbits_texture.png
 Pumpkin_halloweenbits_texture.png::CompressedTexture2D::7292279912752190636::1798277447::1798277449::1::::<><><>0<>0<>c2040f1730927a28b756171c39eb0ae1<>res://.godot/imported/Pumpkin_halloweenbits_texture.png-241b68798ffab24068837112e3a98641.s3tc.ctex::
@@ -166,25 +172,28 @@ signal-hub.gd::GDScript::4905435906850129744::1798274208::0::1::::<>Node<><>0<>0
 ::res://resources/::1796214158
 high-score.gd::GDScript::7607514170343131357::1749045531::0::1::::HighScore<>Resource<><>0<>0<><>::
 high-scores.gd::GDScript::85427351559090885::1796214158::0::1::::HighScores<>Resource<><>0<>0<><>::
-::res://scenes/::1798277551
+::res://scenes/::1798282171
 ::res://scenes/effects/::1797073146
 ::res://scenes/effects/floating_stars/::1797932932
 floating_stars.tscn::PackedScene::652341093259966948::1797932932::0::1::::<><><>0<>0<><>::uid://dvhn2u120m5f4::::res://assets/images/textures/dot.png
 ::res://scenes/effects/pick_up_stats/::1797932933
 pick_up_stats.tscn::PackedScene::8750564755994934097::1797932933::0::1::::<><><>0<>0<><>::uid://dvhn2u120m5f4::::res://assets/images/textures/dot.png
 ::res://scenes/enemies/::1798277555
-::res://scenes/enemies/pumpkin/::1798278972
-pumpkin.gd::GDScript::2471846782746625654::1798278972::0::1::::Pumpkin<>CharacterBody3D<><>0<>0<><>::
-pumpkin.tscn::PackedScene::877974284588486090::1798278972::0::1::::<><><>0<>0<><>::uid://bbhm7qn4833qw::::res://scenes/enemies/pumpkin/pumpkin.gd<>uid://vo3vjd4yh11s::::res://assets/models/kay/Pumpkin.glb<>uid://bc7oqn83xl1t6::::res://assets/audio/enemies/pumpkin.wav<>uid://kcs4xy2cc7to::::res://scenes/units/link_player/link_player.tscn<>uid://cd5cte3b8xsnk::::res://scenes/units/falls_off/falls_off.tscn
-::res://scenes/granny/::1798276429
+::res://scenes/enemies/pumpkin/::1798286860
+pumpkin.gd::GDScript::2471846782746625654::1798286860::0::1::::Pumpkin<>CharacterBody3D<><>0<>0<><>::
+pumpkin.tscn::PackedScene::877974284588486090::1798282268::0::1::::<><><>0<>0<><>::uid://bbhm7qn4833qw::::res://scenes/enemies/pumpkin/pumpkin.gd<>uid://vo3vjd4yh11s::::res://assets/models/kay/Pumpkin.glb<>uid://bc7oqn83xl1t6::::res://assets/audio/enemies/pumpkin.wav<>uid://kcs4xy2cc7to::::res://scenes/units/link_player/link_player.tscn<>uid://cd5cte3b8xsnk::::res://scenes/units/falls_off/falls_off.tscn
+::res://scenes/ghost/::1798286983
+ghost.gd::GDScript::3744399954622021738::1798286983::0::1::::Ghost<>Node3D<><>0<>0<><>::
+ghost.tscn::PackedScene::6670181200290700118::1798286983::0::1::::<><><>0<>0<><>::uid://nqgvpbq30ga6::::res://assets/models/graveyard/Textures/colormap.png<>uid://btl2yqskock15::::res://scenes/ghost/ghost.gd<>uid://kcs4xy2cc7to::::res://scenes/units/link_player/link_player.tscn
+::res://scenes/granny/::1798280714
 granny.gd::GDScript::4035492350936675989::1798273695::0::1::::Granny<>CharacterBody3D<><>0<>0<><>::
-granny.tscn::PackedScene::223054350856786942::1798276429::0::1::::<><><>0<>0<><>::uid://cgq7kg78mrm7p::::res://assets/models/granny/Granny_FitnessGrandma_diffuse.jpg<>uid://bxq277wmmbrtd::::res://scenes/granny/granny.gd<>uid://c2vbqylaj4w8b::::res://assets/models/granny/Granny_FitnessGrandma_normal.jpg<>uid://dj1u7qvp1wxk3::::res://assets/models/granny/Granny_FitnessGrandma_FaceAnimMap.png
-::res://scenes/hud/::1798272972
-hud.gd::GDScript::3673489168199257680::1798272940::0::1::::<>Control<><>0<>0<><>::
+granny.tscn::PackedScene::223054350856786942::1798280714::0::1::::<><><>0<>0<><>::uid://cgq7kg78mrm7p::::res://assets/models/granny/Granny_FitnessGrandma_diffuse.jpg<>uid://bxq277wmmbrtd::::res://scenes/granny/granny.gd<>uid://c2vbqylaj4w8b::::res://assets/models/granny/Granny_FitnessGrandma_normal.jpg<>uid://dj1u7qvp1wxk3::::res://assets/models/granny/Granny_FitnessGrandma_FaceAnimMap.png
+::res://scenes/hud/::1798281967
+hud.gd::GDScript::3673489168199257680::1798281967::0::1::::<>Control<><>0<>0<><>::
 hud.tscn::PackedScene::7738289071517410559::1798272972::0::1::::<><><>0<>0<><>::uid://bslp3hmi6b0do::::res://scenes/hud/hud.gd<>uid://50lw50i0lwmk::::res://assets/images/textures/kenney_prototype-textures/Items/jewel.png<>uid://d10e812qr3xe7::::res://assets/images/textures/kenney_prototype-textures/Items/coin-gold.png<>uid://c3844posdmli7::::res://assets/fonts/LuckiestGuy-Regular.ttf<>uid://cx035unovrsy::::res://assets/images/textures/kenney_prototype-textures/Items/key.png
-::res://scenes/level/::1798277888
+::res://scenes/level/::1798286892
 level-base.gd::GDScript::7906080679076770369::1798272154::0::1::::<>Node<><>0<>0<><>::
-level-base.tscn::PackedScene::3253767895970175850::1798277888::0::1::::<><><>0<>0<><>::uid://cbfj8x6yxtq32::::res://assets/images/hdr/LevelSky.hdr<>uid://dkv081yb17o7j::::res://scenes/level/level-base.gd<>uid://diiqqw6341r72::::res://scenes/hud/hud.tscn<>uid://dvxhdoqb1xwpm::::res://assets/audio/music/Adventures in Adventureland.mp3<>uid://cgnfsivumhmys::::res://assets/audio/music/Lord of the Rangs.mp3<>uid://mvo16158h458::::res://scenes/platforms/test_platform.tscn<>uid://dgbw4qxpotdm::::res://scenes/granny/granny.tscn<>uid://3ikkw6gqt3k7::::res://scenes/pickup/gem.tscn<>uid://boxmxmm72w5mp::::res://scenes/pickup/coin.tscn<>uid://c6s0iu6kjw1us::::res://scenes/pickup/key.tscn<>uid://0a15crtbpb1f::::res://scenes/pickup_tracker/pickup_tracker.tscn<>uid://bamimnv7qa3o8::::res://scenes/level_exit/level_exit.tscn<>uid://mrkdxco5vyt3::::res://scenes/enemies/pumpkin/pumpkin.tscn
+level-base.tscn::PackedScene::3253767895970175850::1798286892::0::1::::<><><>0<>0<><>::uid://cbfj8x6yxtq32::::res://assets/images/hdr/LevelSky.hdr<>uid://dkv081yb17o7j::::res://scenes/level/level-base.gd<>uid://diiqqw6341r72::::res://scenes/hud/hud.tscn<>uid://dvxhdoqb1xwpm::::res://assets/audio/music/Adventures in Adventureland.mp3<>uid://cgnfsivumhmys::::res://assets/audio/music/Lord of the Rangs.mp3<>uid://mvo16158h458::::res://scenes/platforms/test_platform.tscn<>uid://dgbw4qxpotdm::::res://scenes/granny/granny.tscn<>uid://3ikkw6gqt3k7::::res://scenes/pickup/gem.tscn<>uid://boxmxmm72w5mp::::res://scenes/pickup/coin.tscn<>uid://c6s0iu6kjw1us::::res://scenes/pickup/key.tscn<>uid://0a15crtbpb1f::::res://scenes/pickup_tracker/pickup_tracker.tscn<>uid://bamimnv7qa3o8::::res://scenes/level_exit/level_exit.tscn<>uid://c2bc561qd38jq::::res://scenes/ghost/ghost.tscn
 ::res://scenes/level_exit/::1798272195
 level_exit.gd::GDScript::4878536962409272443::1798272195::0::1::::<>Node3D<><>0<>0<><>::
 level_exit.tscn::PackedScene::2411701098930601261::1797932937::0::1::::<><><>0<>0<><>::uid://cbrg15n1cx6mp::::res://scenes/level_exit/level_exit.gd<>uid://3umxmqyeqnso::::res://assets/models/platformer/door-rotate-large.glb<>uid://d3frsm674t5n5::::res://assets/models/platformer/fence-straight.glb<>uid://bhkg0djyuq6xj::::res://assets/audio/effects/242503__wrong-action.wav
@@ -212,6 +221,6 @@ falls_off.tscn::PackedScene::5045494848430202484::1798273449::0::1::::<><><>0<>0
 ::res://scenes/units/life_timer/::1798276127
 life_timer.gd::GDScript::1032629207120469260::1798276127::0::1::::<>Node<><>0<>0<><>::
 life_timer.tscn::PackedScene::5285599197157379025::1798276127::0::1::::<><><>0<>0<><>::uid://oyhitrm4rb05::::res://scenes/units/life_timer/life_timer.gd
-::res://scenes/units/link_player/::1798276080
-link_player.gd::GDScript::2499921271588556909::1798276080::0::1::::LinkPlayer<>Node<><>0<>0<><>::
+::res://scenes/units/link_player/::1798286813
+link_player.gd::GDScript::2499921271588556909::1798286813::0::1::::LinkPlayer<>Node<><>0<>0<><>::
 link_player.tscn::PackedScene::707163132123386404::1798273446::0::1::::<><><>0<>0<><>::uid://bbu8lq3xgu6ej::::res://scenes/units/link_player/link_player.gd

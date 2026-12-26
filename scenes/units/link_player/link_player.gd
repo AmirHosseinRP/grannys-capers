@@ -40,10 +40,6 @@ func direction_to_granny(our_pos: Vector3) -> Vector3:
 	return our_pos.direction_to(granny_ref.global_position)
 
 
-func granny_too_close(our_pos: Vector3) -> bool:
-	return our_pos.distance_to(granny_ref.global_position) < 0.2
-
-
 func find_ref() -> void:
 	granny_ref = get_tree().get_first_node_in_group(Granny.GROUP_NAME)
 

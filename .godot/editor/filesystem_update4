@@ -1,4 +1,2 @@
-res://scenes/enemies/pumpkin/pumpkin.tscn
-res://scenes/enemies/pumpkin/pumpkin.gd
-res://scenes/level/level-base.tscn
-res://scenes/granny/granny.tscn
+res://scenes/ghost/ghost.tscn
+res://scenes/ghost/ghost.gd

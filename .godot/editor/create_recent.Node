@@ -1,6 +1,8 @@
-Label3D
 Timer
+VisibleOnScreenNotifier3D
 AudioStreamPlayer3D
+Node3D
+Label3D
 CollisionShape3D
 CharacterBody3D
 Node
@@ -8,7 +10,5 @@ AudioStreamPlayer
 Label
 VBoxContainer
 ColorRect
-Node3D
 StaticBody3D
 Area3D
-TextureRect
