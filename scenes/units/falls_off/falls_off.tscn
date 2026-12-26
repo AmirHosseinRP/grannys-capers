@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://cd5cte3b8xsnk"]
+
+[ext_resource type="Script" uid="uid://cjjt2tn1cnv4n" path="res://scenes/units/falls_off/falls_off.gd" id="1_4l325"]
+
+[node name="FallsOff" type="Node3D" unique_id=2116193485]
+script = ExtResource("1_4l325")

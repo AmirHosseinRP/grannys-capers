@@ -30,7 +30,7 @@ func _on_key_collected() -> void:
 func _on_area_3d_body_entered(body: Node3D) -> void:
 	if body is Granny:
 		if is_key_collected:
-			print("level compeleted")
+			SignalHub.emit_level_completed()
 		else:
 			label_holder.show()
 			effects.play()

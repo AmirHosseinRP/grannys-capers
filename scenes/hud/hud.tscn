@@ -6,6 +6,16 @@
 [ext_resource type="FontFile" uid="uid://c3844posdmli7" path="res://assets/fonts/LuckiestGuy-Regular.ttf" id="3_c45xl"]
 [ext_resource type="Texture2D" uid="uid://cx035unovrsy" path="res://assets/images/textures/kenney_prototype-textures/Items/key.png" id="5_mgtrf"]
 
+[sub_resource type="LabelSettings" id="LabelSettings_v7mo4"]
+font_size = 124
+font_color = Color(0.21176471, 0.29803923, 1, 1)
+outline_size = 24
+
+[sub_resource type="LabelSettings" id="LabelSettings_n56i7"]
+font_size = 64
+font_color = Color(0, 0.50980395, 0.22352941, 1)
+outline_size = 14
+
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_0bx4p"]
 content_margin_left = 24.0
 content_margin_top = 12.0
@@ -30,6 +40,40 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 script = ExtResource("1_ysf55")
+
+[node name="LevelCompleteRect" type="ColorRect" parent="." unique_id=443979490]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.3647059, 0, 0.87058824, 0.60784316)
+
+[node name="VBox" type="VBoxContainer" parent="LevelCompleteRect" unique_id=143192334]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -20.0
+offset_top = -20.0
+offset_right = 20.0
+offset_bottom = 20.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="CompleteLabel" type="Label" parent="LevelCompleteRect/VBox" unique_id=912245888]
+layout_mode = 2
+text = "Level Complete!"
+label_settings = SubResource("LabelSettings_v7mo4")
+
+[node name="ContinueLabel" type="Label" parent="LevelCompleteRect/VBox" unique_id=133733796]
+layout_mode = 2
+size_flags_horizontal = 4
+text = "Press Space to Continue"
+label_settings = SubResource("LabelSettings_n56i7")
 
 [node name="Panel" type="PanelContainer" parent="." unique_id=988399568]
 layout_mode = 1
@@ -91,3 +135,5 @@ layout_mode = 2
 size_flags_horizontal = 0
 text = "Exit Now"
 label_settings = SubResource("LabelSettings_mgtrf")
+
+[node name="Music" type="AudioStreamPlayer" parent="." unique_id=1170763800]

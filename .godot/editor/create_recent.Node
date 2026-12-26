@@ -1,4 +1,8 @@
+Node
+AudioStreamPlayer
 Label
+VBoxContainer
+ColorRect
 AudioStreamPlayer3D
 Label3D
 Node3D
@@ -8,7 +12,3 @@ Area3D
 TextureRect
 HBoxContainer
 PanelContainer
-Node
-GPUParticles3D
-AnimationPlayer
-MeshInstance3D

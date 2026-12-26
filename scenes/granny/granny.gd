@@ -4,6 +4,7 @@ extends CharacterBody3D
 @onready var debug_label: Label3D = $DebugLabel
 
 const GRAVITY: float = 30.0
+const GROUP_NAME: String = "Granny"
 
 @export var movement_speed: float = 4.0
 @export var rotation_speed: float = 2.7
@@ -13,6 +14,10 @@ const GRAVITY: float = 30.0
 
 var can_double_jump: bool = false
 var is_moving: bool = false
+
+
+func _enter_tree() -> void:
+	add_to_group(GROUP_NAME)
 
 
 func _physics_process(delta: float) -> void:

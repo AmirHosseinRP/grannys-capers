@@ -12,7 +12,7 @@ dest_files=["res://.godot/imported/Lord of the Rangs.mp3-55e923b2f37d77dec46fd47
 
 [params]
 
-loop=false
+loop=true
 loop_offset=0
 bpm=0
 beat_count=0
