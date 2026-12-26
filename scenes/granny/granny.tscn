@@ -8464,6 +8464,7 @@ shape = SubResource("CapsuleShape3D_blt1j")
 
 [node name="DebugLabel" type="Label3D" parent="." unique_id=1746152498]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.284442, -0.101465225)
+visible = false
 billboard = 1
 text = "000
 000

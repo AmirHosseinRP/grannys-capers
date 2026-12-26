@@ -12,6 +12,7 @@
 [ext_resource type="PackedScene" uid="uid://c6s0iu6kjw1us" path="res://scenes/pickup/key.tscn" id="10_250hi"]
 [ext_resource type="PackedScene" uid="uid://0a15crtbpb1f" path="res://scenes/pickup_tracker/pickup_tracker.tscn" id="10_mlswh"]
 [ext_resource type="PackedScene" uid="uid://bamimnv7qa3o8" path="res://scenes/level_exit/level_exit.tscn" id="12_oco8s"]
+[ext_resource type="PackedScene" uid="uid://mrkdxco5vyt3" path="res://scenes/enemies/pumpkin/pumpkin.tscn" id="13_xhy8d"]
 
 [sub_resource type="PanoramaSkyMaterial" id="PanoramaSkyMaterial_bgw71"]
 panorama = ExtResource("1_5ufo3")
@@ -46,7 +47,7 @@ shadow_enabled = true
 
 [node name="Music" type="AudioStreamPlayer" parent="." unique_id=402594016]
 stream = SubResource("AudioStreamRandomizer_txgif")
-volume_db = -10.0
+volume_db = -15.0
 autoplay = true
 
 [node name="TestPlatform" parent="." unique_id=1179181503 instance=ExtResource("6_qjfcp")]
@@ -70,3 +71,6 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -13, 2, -5)
 
 [node name="LevelExit" parent="." unique_id=1166549211 instance=ExtResource("12_oco8s")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -9.592386, 1.3733482, 0)
+
+[node name="Pumpkin" parent="." unique_id=1505912107 instance=ExtResource("13_xhy8d")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7.2360945, 6.872014, 10.323161)

@@ -1,0 +1,45 @@
+[gd_scene format=3 uid="uid://mrkdxco5vyt3"]
+
+[ext_resource type="Script" uid="uid://bbhm7qn4833qw" path="res://scenes/enemies/pumpkin/pumpkin.gd" id="1_8tqiu"]
+[ext_resource type="PackedScene" uid="uid://vo3vjd4yh11s" path="res://assets/models/kay/Pumpkin.glb" id="1_xfqbw"]
+[ext_resource type="AudioStream" uid="uid://bc7oqn83xl1t6" path="res://assets/audio/enemies/pumpkin.wav" id="2_4yoq6"]
+[ext_resource type="PackedScene" uid="uid://kcs4xy2cc7to" path="res://scenes/units/link_player/link_player.tscn" id="3_jyb4t"]
+[ext_resource type="PackedScene" uid="uid://cd5cte3b8xsnk" path="res://scenes/units/falls_off/falls_off.tscn" id="4_tq2of"]
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_xfqbw"]
+radius = 0.34373474
+height = 0.8325043
+
+[node name="Pumpkin" type="CharacterBody3D" unique_id=1505912107]
+collision_layer = 0
+script = ExtResource("1_8tqiu")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=154113792]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.42290533, 0)
+shape = SubResource("CapsuleShape3D_xfqbw")
+
+[node name="Pumpkin" parent="." unique_id=1135306907 instance=ExtResource("1_xfqbw")]
+transform = Transform3D(-0.8, 0, -6.9938224e-08, 0, 0.8, 0, 6.9938224e-08, 0, -0.8, 0, 0, 0)
+
+[node name="Effect" type="AudioStreamPlayer3D" parent="." unique_id=1796002329]
+stream = ExtResource("2_4yoq6")
+volume_db = -10.0
+
+[node name="JumpTimer" type="Timer" parent="." unique_id=1165635046]
+wait_time = 3.0
+one_shot = true
+
+[node name="LinkPlayer" parent="." unique_id=1154078804 instance=ExtResource("3_jyb4t")]
+
+[node name="FallsOff" parent="." unique_id=2116193485 instance=ExtResource("4_tq2of")]
+
+[node name="DebugLabel" type="Label3D" parent="." unique_id=332915595]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.3309541, 0)
+visible = false
+billboard = 1
+text = "sdafsd
+asdfasdf
+asdfsafd"
+font_size = 40
+
+[connection signal="timeout" from="JumpTimer" to="." method="_on_jump_timer_timeout"]

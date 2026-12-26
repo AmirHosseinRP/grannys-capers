@@ -1,14 +1,4 @@
-res://scenes/hud/hud.tscn
-res://globals/signal-hub.gd
+res://scenes/enemies/pumpkin/pumpkin.tscn
+res://scenes/enemies/pumpkin/pumpkin.gd
 res://scenes/level/level-base.tscn
-res://scenes/level/level-base.gd
-res://scenes/level_exit/level_exit.gd
-res://scenes/hud/hud.gd
-res://scenes/units/link_player/link_player.gd
-res://scenes/units/link_player/link_player.tscn
-res://scenes/units/falls_off/falls_off.tscn
-res://scenes/units/life_timer/life_timer.tscn
-res://scenes/units/falls_off/falls_off.gd
-res://scenes/units/life_timer/life_timer.gd
-res://scenes/granny/granny.gd
 res://scenes/granny/granny.tscn
