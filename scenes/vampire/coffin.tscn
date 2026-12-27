@@ -1,0 +1,187 @@
+[gd_scene format=3 uid="uid://bnx3fyg8cjui"]
+
+[ext_resource type="PackedScene" uid="uid://vknp3m0clk0r" path="res://assets/models/graveyard/coffin-old.glb" id="1_qi4xf"]
+[ext_resource type="PackedScene" uid="uid://cwmlx38m4ud8o" path="res://assets/models/graveyard/coffin.glb" id="2_jvcoo"]
+[ext_resource type="PackedScene" uid="uid://bbkhj2vvaj5sk" path="res://scenes/vampire/vampire_model.tscn" id="3_jvcoo"]
+[ext_resource type="AudioStream" uid="uid://dgiaa0yrnjwil" path="res://assets/audio/enemies/coffin_open.wav" id="4_gjthw"]
+[ext_resource type="AudioStream" uid="uid://d2otxujuar6x2" path="res://assets/audio/enemies/269115__visualpony__growl-4.wav" id="5_vs0nj"]
+[ext_resource type="PackedScene" uid="uid://kcs4xy2cc7to" path="res://scenes/units/link_player/link_player.tscn" id="6_vs0nj"]
+
+[sub_resource type="Animation" id="Animation_jvcoo"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("coffin2:rotation")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector3(0, 0, 0)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("coffin-old2:visible")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [false]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("VampireModel:visible")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [false]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("coffin2:visible")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [true]
+}
+tracks/4/type = "value"
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/path = NodePath("VampireModel:rotation")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector3(1.5707964, -3.1415925, 0)]
+}
+
+[sub_resource type="Animation" id="Animation_6a4r7"]
+resource_name = "rise"
+length = 3.5000000000000004
+step = 0.1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("coffin2:rotation")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.2, 0.5, 0.8, 1.2, 1.6, 1.9999998),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1),
+"update": 0,
+"values": [Vector3(0, 0, 0), Vector3(0, -0.43633232, 0), Vector3(0, 0.43633232, 0), Vector3(0, -0.43633232, 0), Vector3(0, 0.43633232, 0), Vector3(0, -0.43633232, 0), Vector3(0, 0, 0)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("coffin-old2:visible")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 2),
+"transitions": PackedFloat32Array(1, 1),
+"update": 1,
+"values": [false, true]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("VampireModel:visible")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0, 2),
+"transitions": PackedFloat32Array(1, 1),
+"update": 1,
+"values": [false, true]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("coffin2:visible")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0, 2),
+"transitions": PackedFloat32Array(1, 1),
+"update": 1,
+"values": [true, false]
+}
+tracks/4/type = "audio"
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/path = NodePath("Sounds")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/keys = {
+"clips": [{
+"end_offset": 0.0,
+"start_offset": 0.0,
+"stream": ExtResource("4_gjthw")
+}, {
+"end_offset": 0.0,
+"start_offset": 0.0,
+"stream": ExtResource("5_vs0nj")
+}],
+"times": PackedFloat32Array(0.100000024, 1.9)
+}
+tracks/4/use_blend = true
+tracks/5/type = "value"
+tracks/5/imported = false
+tracks/5/enabled = true
+tracks/5/path = NodePath("VampireModel:rotation")
+tracks/5/interp = 1
+tracks/5/loop_wrap = true
+tracks/5/keys = {
+"times": PackedFloat32Array(0, 2, 3.4),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [Vector3(1.5707964, -3.1415925, 0), Vector3(1.5707964, -3.1415925, 0), Vector3(0, -3.1415927, 0)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_gjthw"]
+_data = {
+&"RESET": SubResource("Animation_jvcoo"),
+&"rise": SubResource("Animation_6a4r7")
+}
+
+[node name="Coffin" type="Node3D" unique_id=215690914]
+
+[node name="coffin-old2" parent="." unique_id=1932699004 instance=ExtResource("1_qi4xf")]
+transform = Transform3D(1.5, 0, 0, 0, 1.5, 0, 0, 0, 1.5, 0, -0.14, -0.52)
+visible = false
+
+[node name="coffin2" parent="." unique_id=1472803355 instance=ExtResource("2_jvcoo")]
+transform = Transform3D(1.5, 0, 0, 0, 1.5, 0, 0, 0, 1.5, 0, -0.14, -0.52)
+
+[node name="VampireModel" parent="." unique_id=269162708 instance=ExtResource("3_jvcoo")]
+transform = Transform3D(-1, -1.509958e-07, 6.600236e-15, 0, -4.371139e-08, -1, 1.509958e-07, -1, 4.371139e-08, 0, 0, 0)
+visible = false
+
+[node name="Sounds" type="AudioStreamPlayer3D" parent="." unique_id=2088248115]
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=930867502]
+libraries/ = SubResource("AnimationLibrary_gjthw")
+
+[node name="RayCast3D" type="RayCast3D" parent="." unique_id=1746346183]
+target_position = Vector3(0, 0, -5)
+collision_mask = 3
+debug_shape_custom_color = Color(0.9263408, 0, 0.01201536, 1)
+debug_shape_thickness = 4
+
+[node name="LinkPlayer" parent="." unique_id=1154078804 instance=ExtResource("6_vs0nj")]

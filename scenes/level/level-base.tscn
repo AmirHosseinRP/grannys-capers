@@ -12,7 +12,7 @@
 [ext_resource type="PackedScene" uid="uid://c6s0iu6kjw1us" path="res://scenes/pickup/key.tscn" id="10_250hi"]
 [ext_resource type="PackedScene" uid="uid://0a15crtbpb1f" path="res://scenes/pickup_tracker/pickup_tracker.tscn" id="10_mlswh"]
 [ext_resource type="PackedScene" uid="uid://bamimnv7qa3o8" path="res://scenes/level_exit/level_exit.tscn" id="12_oco8s"]
-[ext_resource type="PackedScene" uid="uid://c2bc561qd38jq" path="res://scenes/ghost/ghost.tscn" id="13_xhy8d"]
+[ext_resource type="PackedScene" uid="uid://bnx3fyg8cjui" path="res://scenes/vampire/coffin.tscn" id="13_xhy8d"]
 
 [sub_resource type="PanoramaSkyMaterial" id="PanoramaSkyMaterial_bgw71"]
 panorama = ExtResource("1_5ufo3")
@@ -72,5 +72,5 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -13, 2, -5)
 [node name="LevelExit" parent="." unique_id=1166549211 instance=ExtResource("12_oco8s")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -9.592386, 1.3733482, 0)
 
-[node name="Ghost" parent="." unique_id=1649783713 instance=ExtResource("13_xhy8d")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7.7901516, 2.3269157, -3.2139187)
+[node name="Coffin" parent="." unique_id=215690914 instance=ExtResource("13_xhy8d")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -9.575578, 1.8376122, 3.7392335)

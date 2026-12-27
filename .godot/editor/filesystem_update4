@@ -1,2 +1,2 @@
-res://scenes/ghost/ghost.tscn
-res://scenes/ghost/ghost.gd
+res://scenes/vampire/coffin.tscn
+res://scenes/level/level-base.tscn
