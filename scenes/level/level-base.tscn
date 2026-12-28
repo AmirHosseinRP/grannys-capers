@@ -10,12 +10,10 @@
 [ext_resource type="PackedScene" uid="uid://dgbw4qxpotdm" path="res://scenes/granny/granny.tscn" id="7_jjupt"]
 [ext_resource type="PackedScene" uid="uid://3ikkw6gqt3k7" path="res://scenes/pickup/gem.tscn" id="8_frfjy"]
 [ext_resource type="PackedScene" uid="uid://boxmxmm72w5mp" path="res://scenes/pickup/coin.tscn" id="9_1jbjt"]
-[ext_resource type="PackedScene" uid="uid://mrkdxco5vyt3" path="res://scenes/enemies/pumpkin/pumpkin.tscn" id="9_t8u7b"]
 [ext_resource type="PackedScene" uid="uid://c6s0iu6kjw1us" path="res://scenes/pickup/key.tscn" id="10_250hi"]
-[ext_resource type="PackedScene" uid="uid://c2bc561qd38jq" path="res://scenes/ghost/ghost.tscn" id="10_lxnij"]
 [ext_resource type="PackedScene" uid="uid://0a15crtbpb1f" path="res://scenes/pickup_tracker/pickup_tracker.tscn" id="10_mlswh"]
 [ext_resource type="PackedScene" uid="uid://bamimnv7qa3o8" path="res://scenes/level_exit/level_exit.tscn" id="12_oco8s"]
-[ext_resource type="PackedScene" uid="uid://bnx3fyg8cjui" path="res://scenes/vampire/coffin.tscn" id="13_xhy8d"]
+[ext_resource type="PackedScene" uid="uid://cnhytr50aojtc" path="res://scenes/turret/turret.tscn" id="14_rc1u1"]
 
 [sub_resource type="PanoramaSkyMaterial" id="PanoramaSkyMaterial_bgw71"]
 panorama = ExtResource("1_5ufo3")
@@ -61,15 +59,6 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 9.657253, 0)
 
 [node name="ObjectContainer" parent="." unique_id=1030731273 instance=ExtResource("3_nodqt")]
 
-[node name="Coffin" parent="ObjectContainer" unique_id=215690914 instance=ExtResource("13_xhy8d")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -9.109752, 1.8376122, 3.1215525)
-
-[node name="Pumpkin" parent="ObjectContainer" unique_id=1505912107 instance=ExtResource("9_t8u7b")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.7924461, 2.4359198, 3.58529)
-
-[node name="Ghost" parent="ObjectContainer" unique_id=1649783713 instance=ExtResource("10_lxnij")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -10.643684, 2.382289, 8.063344)
-
 [node name="Pickups" type="Node" parent="." unique_id=126342586]
 
 [node name="Gem" parent="Pickups" unique_id=1870016815 instance=ExtResource("8_frfjy")]
@@ -85,3 +74,6 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -13, 2, -5)
 
 [node name="LevelExit" parent="." unique_id=1166549211 instance=ExtResource("12_oco8s")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -9.592386, 1.3733482, 0)
+
+[node name="Turret" parent="." unique_id=1737168121 instance=ExtResource("14_rc1u1")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.398343, 1.4228454, 13.15207)

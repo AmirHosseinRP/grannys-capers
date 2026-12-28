@@ -1,11 +1,3 @@
-res://scenes/vampire/coffin.tscn
-res://scenes/vampire/coffin.gd
-res://scenes/vampire/vampire.tscn
-res://scenes/vampire/vampire.gd
 res://scenes/level/level-base.tscn
-res://scenes/vampire/vampire_model.tscn
-res://scenes/vampire/vampire_model.gd
-res://globals/signal-hub.gd
-res://scenes/object_container/object_container.tscn
-res://scenes/object_container/object_container.gd
-res://scenes/level/level-base.gd
+res://scenes/turret/turret.tscn
+res://scenes/turret/turret.gd

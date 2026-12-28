@@ -1,0 +1,45 @@
+[gd_scene format=3 uid="uid://cnhytr50aojtc"]
+
+[ext_resource type="PackedScene" uid="uid://0tmgrmb052dd" path="res://assets/models/tower/tower-square-build-b.glb" id="1_i6dxt"]
+[ext_resource type="Script" uid="uid://dp8nvym8426b5" path="res://scenes/turret/turret.gd" id="1_ynqyc"]
+[ext_resource type="PackedScene" uid="uid://da0dgvwq7k0wy" path="res://assets/models/tower/weapon-turret.glb" id="2_rmqmx"]
+[ext_resource type="PackedScene" uid="uid://kcs4xy2cc7to" path="res://scenes/units/link_player/link_player.tscn" id="3_m8ak0"]
+[ext_resource type="AudioStream" uid="uid://detww8deb1r6g" path="res://assets/audio/enemies/Spell_02_Short.wav" id="4_ynqyc"]
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_rmqmx"]
+radius = 7.0
+
+[node name="Turret" type="Node3D" unique_id=1737168121]
+script = ExtResource("1_ynqyc")
+
+[node name="tower-square-build-b2" parent="." unique_id=419585749 instance=ExtResource("1_i6dxt")]
+transform = Transform3D(1.5, 0, 0, 0, 1.5, 0, 0, 0, 1.5, 0, 0, 0)
+
+[node name="Pivot" type="Node3D" parent="." unique_id=216995266]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.1983942, 0)
+
+[node name="weapon-turret2" parent="Pivot" unique_id=1031992842 instance=ExtResource("2_rmqmx")]
+transform = Transform3D(-1.5, 0, -1.3113416e-07, 0, 1.5, 0, 1.3113416e-07, 0, -1.5, 0, 0, 0)
+
+[node name="Marker3D" type="Marker3D" parent="Pivot" unique_id=2051719931]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.51325655, -0.5001431)
+
+[node name="ShootTimer" type="Timer" parent="." unique_id=1646223448]
+wait_time = 2.0
+
+[node name="PlayerDetector" type="Area3D" parent="." unique_id=549747460]
+collision_layer = 0
+collision_mask = 2
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="PlayerDetector" unique_id=432006898]
+shape = SubResource("SphereShape3D_rmqmx")
+
+[node name="LinkPlayer" parent="." unique_id=1154078804 instance=ExtResource("3_m8ak0")]
+
+[node name="Effect" type="AudioStreamPlayer3D" parent="." unique_id=35332648]
+stream = ExtResource("4_ynqyc")
+volume_db = -10.0
+
+[connection signal="timeout" from="ShootTimer" to="." method="_on_shoot_timer_timeout"]
+[connection signal="body_entered" from="PlayerDetector" to="." method="_on_player_detector_body_entered"]
+[connection signal="body_exited" from="PlayerDetector" to="." method="_on_player_detector_body_exited"]
