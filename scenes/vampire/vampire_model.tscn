@@ -1,5 +1,6 @@
 [gd_scene format=4 uid="uid://bbkhj2vvaj5sk"]
 
+[ext_resource type="Script" uid="uid://c11mv0ihfn0p" path="res://scenes/vampire/vampire_model.gd" id="1_800tk"]
 [ext_resource type="Texture2D" uid="uid://nqgvpbq30ga6" path="res://assets/models/graveyard/Textures/colormap.png" id="1_eyajv"]
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_liid6"]
@@ -2474,6 +2475,7 @@ _data = {
 }
 
 [node name="VampireModel" type="Node3D" unique_id=269162708]
+script = ExtResource("1_800tk")
 
 [node name="character-vampire" type="Node3D" parent="." unique_id=885791755]
 transform = Transform3D(-1.5, 0, -1.3113416e-07, 0, 1.5, 0, 1.3113416e-07, 0, -1.5, 0, 0, 0)
@@ -2493,11 +2495,11 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.4438228e-15, 0.223184, -7.
 mesh = SubResource("ArrayMesh_5goaq")
 
 [node name="arm-left" type="MeshInstance3D" parent="character-vampire/root/torso" unique_id=415219870]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.15, 0.2, 0.0025)
+transform = Transform3D(0.7071067, 0.7071068, 0, -0.7071068, 0.7071067, 0, 0, 0, 1, 0.15, 0.2, 0.0025)
 mesh = SubResource("ArrayMesh_soax1")
 
 [node name="arm-right" type="MeshInstance3D" parent="character-vampire/root/torso" unique_id=1470495577]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.15, 0.2, 0.0025)
+transform = Transform3D(0.70710677, -0.70710677, 0, 0.70710677, 0.70710677, 0, 0, 0, 1, -0.15, 0.2, 0.0025)
 mesh = SubResource("ArrayMesh_otgrw")
 
 [node name="cape" type="MeshInstance3D" parent="character-vampire/root/torso" unique_id=1059325675]

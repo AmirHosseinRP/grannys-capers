@@ -6,6 +6,7 @@ signal all_gems_collected()
 signal key_collected()
 signal level_completed()
 signal player_died()
+signal add_new_scene(object: Node3D, position: Vector3)
 
 
 func emit_pickup_collected(pickup: Pickup) -> void:
@@ -30,3 +31,7 @@ func emit_level_completed() -> void:
 
 func emit_player_died() -> void:
 	player_died.emit()
+
+
+func emit_add_new_scene(object: Node3D, position: Vector3) -> void:
+	add_new_scene.emit(object, position)

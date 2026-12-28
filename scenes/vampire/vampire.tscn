@@ -1,0 +1,46 @@
+[gd_scene format=3 uid="uid://0p1a2i5gukrq"]
+
+[ext_resource type="PackedScene" uid="uid://bbkhj2vvaj5sk" path="res://scenes/vampire/vampire_model.tscn" id="1_2nvup"]
+[ext_resource type="Script" uid="uid://t0u636dmyht1" path="res://scenes/vampire/vampire.gd" id="1_bng2v"]
+[ext_resource type="PackedScene" uid="uid://cd5cte3b8xsnk" path="res://scenes/units/falls_off/falls_off.tscn" id="2_k8sb1"]
+[ext_resource type="PackedScene" uid="uid://kcs4xy2cc7to" path="res://scenes/units/link_player/link_player.tscn" id="3_l42ly"]
+[ext_resource type="AudioStream" uid="uid://cdoho2cind8m5" path="res://assets/audio/enemies/vampire-sucking-blood-short.wav" id="4_ts7bm"]
+[ext_resource type="AudioStream" uid="uid://b7wo6q68ato6a" path="res://assets/audio/enemies/vampire2.wav" id="5_bng2v"]
+[ext_resource type="AudioStream" uid="uid://bi3dfmooc7sev" path="res://assets/audio/enemies/vampire_running.wav" id="6_uwa8y"]
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_2nvup"]
+radius = 0.2919922
+height = 1.2055664
+
+[sub_resource type="AudioStreamRandomizer" id="AudioStreamRandomizer_squv8"]
+streams_count = 2
+stream_0/stream = ExtResource("5_bng2v")
+stream_1/stream = ExtResource("6_uwa8y")
+
+[node name="Vampire" type="CharacterBody3D" unique_id=1649690798]
+collision_layer = 0
+script = ExtResource("1_bng2v")
+
+[node name="VampireModel" parent="." unique_id=269162708 instance=ExtResource("1_2nvup")]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=859505072]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.57592773, 0)
+shape = SubResource("CapsuleShape3D_2nvup")
+
+[node name="FallsOff" parent="." unique_id=2116193485 instance=ExtResource("2_k8sb1")]
+
+[node name="LinkPlayer" parent="." unique_id=1154078804 instance=ExtResource("3_l42ly")]
+
+[node name="BloodEffect" type="AudioStreamPlayer3D" parent="." unique_id=397116453]
+stream = ExtResource("4_ts7bm")
+
+[node name="RunEffect" type="AudioStreamPlayer3D" parent="." unique_id=1094429448]
+stream = SubResource("AudioStreamRandomizer_squv8")
+volume_db = -5.0
+autoplay = true
+
+[node name="RunTimer" type="Timer" parent="." unique_id=2119420849]
+wait_time = 3.0
+autostart = true
+
+[connection signal="timeout" from="RunTimer" to="." method="_on_run_timer_timeout"]
