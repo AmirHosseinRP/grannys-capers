@@ -35,7 +35,18 @@ window/stretch/mode="canvas_items"
 
 [editor_plugins]
 
-enabled=PackedStringArray("res://addons/godit/plugin.cfg", "res://addons/pretty-gd/plugin.cfg")
+enabled=PackedStringArray("res://addons/git_source_control/plugin.cfg", "res://addons/pretty-gd/plugin.cfg")
+
+[git_source_control]
+
+gutter/enabled=true
+filesystem/enabled=true
+gutter/show_untracked=true
+filesystem/show_ignored=false
+gutter/baseline="index"
+git/executable="git"
+git/project_path=""
+git/poll_interval_seconds=2.0
 
 [gui]
 
