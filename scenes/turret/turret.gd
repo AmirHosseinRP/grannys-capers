@@ -1,10 +1,13 @@
 class_name Turret
 extends Node3D
 
+const BULLET = preload("res://scenes/turret/bullet.tscn")
+
 @onready var shoot_timer: Timer = $ShootTimer
 @onready var link_player: LinkPlayer = $LinkPlayer
 @onready var pivot: Node3D = $Pivot
 @onready var effect: AudioStreamPlayer3D = $Effect
+@onready var shoot_point: Marker3D = $Pivot/ShootPoint
 
 var is_in_range: bool = false
 
@@ -20,6 +23,9 @@ func _process(_delta: float) -> void:
 
 
 func shoot() -> void:
+	var bullet: Node3D = BULLET.instantiate()
+	SignalHub.emit_add_new_scene(bullet, shoot_point.global_position)
+
 	effect.play()
 
 

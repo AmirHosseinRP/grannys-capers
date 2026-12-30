@@ -21,7 +21,7 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.1983942, 0)
 [node name="weapon-turret2" parent="Pivot" unique_id=1031992842 instance=ExtResource("2_rmqmx")]
 transform = Transform3D(-1.5, 0, -1.3113416e-07, 0, 1.5, 0, 1.3113416e-07, 0, -1.5, 0, 0, 0)
 
-[node name="Marker3D" type="Marker3D" parent="Pivot" unique_id=2051719931]
+[node name="ShootPoint" type="Marker3D" parent="Pivot" unique_id=2051719931]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.51325655, -0.5001431)
 
 [node name="ShootTimer" type="Timer" parent="." unique_id=1646223448]

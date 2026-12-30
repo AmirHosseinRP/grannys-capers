@@ -16,7 +16,7 @@ var is_on_screen: bool = false
 var frozen_timer: float = 0.0
 
 
-func _process(delta: float) -> void:
+func _physics_process(delta: float) -> void:
 	if !link_player.granny:
 		return
 

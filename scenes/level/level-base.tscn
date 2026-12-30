@@ -55,7 +55,7 @@ autoplay = true
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.19299698, 1.4255904, -0.78200674)
 
 [node name="Granny" parent="." unique_id=1542067616 instance=ExtResource("7_jjupt")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 9.657253, 0)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.4048548, 0)
 
 [node name="ObjectContainer" parent="." unique_id=1030731273 instance=ExtResource("3_nodqt")]
 

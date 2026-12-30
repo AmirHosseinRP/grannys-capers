@@ -1,0 +1,78 @@
+[gd_scene format=3 uid="uid://n3ksvmsoowpn"]
+
+[ext_resource type="PackedScene" uid="uid://chknbt2jbv130" path="res://scenes/units/life_timer/life_timer.tscn" id="1_ebbgg"]
+[ext_resource type="Script" uid="uid://df54j5ss3blf6" path="res://scenes/fireball/fireball.gd" id="1_w2h4j"]
+[ext_resource type="AudioStream" uid="uid://bg1qk4ihr57o0" path="res://assets/audio/effects/player_shoot.wav" id="2_grvey"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_ebbgg"]
+shading_mode = 0
+disable_ambient_light = true
+disable_fog = true
+albedo_color = Color(0.785, 2.108, 2.373, 1)
+
+[sub_resource type="SphereMesh" id="SphereMesh_ebbgg"]
+material = SubResource("StandardMaterial3D_ebbgg")
+radius = 0.15
+height = 0.3
+radial_segments = 8
+rings = 4
+
+[sub_resource type="Gradient" id="Gradient_grvey"]
+offsets = PackedFloat32Array(0, 0.505618, 1)
+colors = PackedColorArray(4.6368585, 0, 3.9697692, 1, 2.7983556, 2.7983556, 2.7983556, 1, 1, 0.75, 0.9625, 1)
+
+[sub_resource type="GradientTexture1D" id="GradientTexture1D_kdhvv"]
+gradient = SubResource("Gradient_grvey")
+
+[sub_resource type="Curve" id="Curve_w2h4j"]
+_data = [Vector2(0, 0), 0.0, 0.0, 0, 0, Vector2(0.50490195, 1), 0.0, 0.0, 0, 0, Vector2(1, 0), 0.0, 0.0, 0, 0]
+point_count = 3
+
+[sub_resource type="CurveTexture" id="CurveTexture_w2h4j"]
+curve = SubResource("Curve_w2h4j")
+
+[sub_resource type="ParticleProcessMaterial" id="ParticleProcessMaterial_ebbgg"]
+emission_shape = 1
+emission_sphere_radius = 0.1
+gravity = Vector3(0, 0, 0)
+scale_min = 0.19999999
+scale_max = 0.7
+scale_curve = SubResource("CurveTexture_w2h4j")
+color = Color(2.3252313, 1.0334473, 2.4687626, 1)
+color_ramp = SubResource("GradientTexture1D_kdhvv")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_w2h4j"]
+transparency = 1
+blend_mode = 1
+shading_mode = 0
+disable_ambient_light = true
+disable_fog = true
+vertex_color_use_as_albedo = true
+
+[sub_resource type="SphereMesh" id="SphereMesh_w2h4j"]
+material = SubResource("StandardMaterial3D_w2h4j")
+radius = 0.05
+height = 0.1
+radial_segments = 8
+rings = 4
+
+[node name="Fireball" type="Node3D" unique_id=1696639666]
+script = ExtResource("1_w2h4j")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=228898711]
+mesh = SubResource("SphereMesh_ebbgg")
+
+[node name="LifeTimer" parent="." unique_id=1649081860 instance=ExtResource("1_ebbgg")]
+
+[node name="Effect" type="AudioStreamPlayer3D" parent="." unique_id=1282776827]
+stream = ExtResource("2_grvey")
+volume_db = -5.0
+autoplay = true
+
+[node name="GPUParticles3D" type="GPUParticles3D" parent="." unique_id=2046532001]
+amount = 32
+lifetime = 0.5
+randomness = 0.2
+fixed_fps = 60
+process_material = SubResource("ParticleProcessMaterial_ebbgg")
+draw_pass_1 = SubResource("SphereMesh_w2h4j")
